@@ -705,4 +705,19 @@ if("IntersectionObserver" in window){
   document.querySelectorAll(".rev").forEach(el=>io.observe(el));
 }else{document.querySelectorAll(".rev").forEach(el=>el.classList.add("in"));}
 </script>
+<script>
+(function(){
+  var hechos={};
+  function cuenta(n){ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:n,title:n,event:true}); }
+  function unaVez(n){ if(!hechos[n]){hechos[n]=1;cuenta(n);} }
+  var v=document.querySelector('.video-presentacion video');
+  if(v){
+    v.addEventListener('play',function(){unaVez('video-inicio');});
+    v.addEventListener('ended',function(){unaVez('video-final');});
+  }
+  var b=document.getElementById('escribeme');
+  if(b) b.addEventListener('click',function(){cuenta('boton-escribeme');});
+})();
+</script>
+<script data-goatcounter="https://reiniciarse50.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
