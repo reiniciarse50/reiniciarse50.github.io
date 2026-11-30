@@ -487,14 +487,36 @@ footer strong{color:#fff}
   .js .rev{opacity:1;transform:none;transition:none}
   .btn:active{transform:none}
 }
+
+/* ===== v8: bloque de la comunidad ===== */
+.com-sec .btn-com{display:inline-block;background:#111;color:#fff;font-size:1.08rem;font-weight:700;padding:.75em 1.6em;cursor:pointer}
+.com-sec .btn-com:hover{background:#333}
+.com-sec .btn-com:focus-visible{outline:3px solid #111;outline-offset:3px}
+.com-sec details{border:0}
+.com-sec summary.btn-com{font:700 1.08rem/1.35 var(--sans);padding:.75em 1.6em;text-align:center}
+.com-sec summary::after{content:none}
+.com-sec details p{margin:1em 0 0}
+@media(max-width:979px){.com-sec details summary.btn-com{display:block}}
+.com-sec{background:#fff;scroll-margin-top:70px}
+.com-sec h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-top:0}
+.com-sec h3{margin:1.4em 0 .3em}
+.com-sec p{font-size:1.08rem;line-height:1.6}
+.com-sec .acciones{display:flex;flex-wrap:wrap}
+#como,#quien,#faq,#contacto{scroll-margin-top:70px}
+header.top .btn-com{margin-left:auto;background:#111;color:#fff;font-size:1.08rem;font-weight:700;padding:.75em 1.6em}
+header.top .btn-com:hover{background:#333}
+@media(max-width:419px){header.top .marca small{display:none}header.top .marca{font-size:.95rem}header.top .btn-com{padding:.65em 1em;font-size:.95rem}}
+.test-inv{max-width:40em;margin:2.6rem auto 0;text-align:center}
+.test-inv h3{font-size:1.4rem}
+.test-inv p{color:#57575A}
 </style>
 </head>
 <body>
 <header class="top" id="cab">
   <div class="wrap">
     <a class="marca" href="#">Reiniciarse a los 50<small>con Rafael Ahumada</small></a>
-    <nav class="menu" aria-label="Principal"><a href="#como">Cómo funciona</a><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></nav>
-    <a class="btn" href="mailto:hola@reiniciarse50.com" data-goatcounter-click="boton-escribeme">Escríbeme</a>
+    <nav class="menu" aria-label="Principal"><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#como">Hablar conmigo</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn btn-com" href="#comunidad" data-goatcounter-click="menu-comunidad">Comunidad</a>
   </div>
 </header>
 
@@ -513,7 +535,7 @@ footer strong{color:#fff}
     <h1>Reiniciarse a los 50</h1>
     <p class="lema">De no estar bien a estar bien.</p>
     <p class="lema2">Tú también puedes volver a ponerte en marcha.</p>
-    <div class="aviso-fase" style="max-width:760px;margin:1.6rem auto 0;padding:1.4rem 1.6rem;border:2px solid #E3A008;border-radius:14px;background:#FFF6DD;color:#111;text-align:center;font-size:1.1rem;line-height:1.6">
+    <div class="aviso-fase" style="max-width:760px;margin:1.6rem auto 0;padding:1.4rem 1.6rem;border:1px solid #C9C9C2;border-radius:14px;background:#F4F4F1;color:#111;text-align:center;font-size:1.1rem;line-height:1.6">
       <p style="margin:0 0 .6em;font-weight:800;font-size:1.35rem;color:#111">Estoy en fase de conversaciones iniciales</p>
       <p style="margin:0 0 .6em">Me encantaría hablar con hombres de más de 50 años que han pasado, o están pasando, por experiencias complicadas.</p>
       <p style="margin:0 0 .6em">Quisiera saber más sobre tus circunstancias actuales y las dificultades que encuentras para avanzar y reinventarte. Y si ya lo has superado, también me gustaría saber cómo lo has conseguido.</p>
@@ -529,51 +551,21 @@ footer strong{color:#fff}
       <p style="margin:.5rem 0 0;font-size:.95rem">hola@reiniciarse50.com</p>
     </figure>
     </div>
+  </div>
+</section>
+
+<section class="com-sec" id="comunidad">
+  <div class="wrap">
     <div class="hero-cols">
       <figure class="hero-img"><img src="camino.jpg" alt="Un hombre camina por una carretera vacía; al fondo, un sofá" width="1376" height="768"></figure>
       <div class="hero-txt">
-    <p class="lead">Muchos hombres, tras superar los 50, nos sentimos perdidos. Una separación, unos hijos que se van de casa, un trabajo que se acaba… o simplemente los años, que pasan. Hasta que un día nos damos cuenta de que no estamos bien.</p>
-    <p class="lead">Pensamos que los malos hábitos de tantos años son lo normal a nuestra edad, y seguimos con ellos. Nos cuesta ponernos en marcha: llamar a ese amigo, buscar un nuevo trabajo, apuntarnos a un gimnasio… Siempre hay una razón para quedarnos en el sofá. <em>«Ya si acaso mañana.»</em></p>
-    <p class="lead">Además, como somos de otra generación, lo de contarle nuestras cosas a otra persona, como que no. No lo hablamos. No queremos ni bromas ni burlas, y menos sentirnos juzgados. Eso, si tenemos a alguien a quien contárselo.</p>
-    <p class="lead lead-fin">Aquí no hay burlas ni reproches. Hay otro hombre que ha pasado por lo mismo y el comienzo de un nuevo camino para ponerte en marcha a partir de los 50.</p>
-        <div class="acciones">
-      <a class="btn" href="mailto:hola@reiniciarse50.com" data-goatcounter-click="boton-escribeme">Escríbeme</a>
-      <a class="btn claro" href="#como">Cómo funciona</a>
-    </div>
+        <h2>Comunidad Reiniciarse a&nbsp;los&nbsp;50</h2>
+        <p>Pasados los 50, a muchos nos cambia el paisaje: una separación, unos hijos que ya hacen su vida fuera de casa, un trabajo que se acaba o, sin más, los años que van cayendo. Y un día te ves descolocado, sin saber hacia dónde tirar.</p>
+        <p>Estamos preparando un sitio para nosotros: un espacio privado, entre hombres de esta edad, para charlar con calma de lo que nos está pasando.</p>
+        <h3>Muy pronto</h3>
+        <details class="acciones"><summary class="btn btn-com" data-goatcounter-click="boton-comunidad">Comunidad</summary><p>Todavía no se puede pedir la entrada. Cuando esté lista, se avisará aquí y en las redes.</p></details>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="suena">
-  <div class="wrap">
-    <h2 class="rev">¿Te has dicho alguna de estas frases?</h2>
-    <div class="frases">
-      <p class="frase rev">Llevo años haciendo lo mismo y ya no me hace bien.</p>
-      <p class="frase rev">Mis hijos se han hecho mayores y ya no me necesitan.</p>
-      <p class="frase rev">Me he abandonado a mí mismo y físicamente no me veo bien.</p>
-      <p class="frase rev">Nadie me llama y no tengo con quién salir a divertirme.</p>
-      <p class="frase rev">Sé que algo tiene que cambiar, pero no sé por dónde empezar.</p>
-      <p class="frase rev">No se lo cuento a nadie porque no quiero que me juzguen ni que se lo tomen a broma.</p>
-      <p class="frase rev">Desde que me separé, la casa se me hace enorme y la vida, más complicada.</p>
-      <p class="frase rev">Me quedé sin trabajo y ya no sé para qué sirvo.</p>
-    </div>
-    <p class="lead rev" style="margin-top:1.6em">Si te reconoces en alguna de estas frases, que sepas que no eres el único. A nuestra edad, muchos de nosotros nos las hemos dicho alguna vez.</p>
-  </div>
-</section>
-
-<section class="ruta-sec" id="como">
-  <div class="wrap">
-    <h2 class="rev">Cómo empezamos</h2>
-    <div class="aviso-fase" style="max-width:760px;margin:1.4rem auto 2rem;padding:1.2rem 1.5rem;border:2px solid #E3A008;border-radius:14px;background:#FFF6DD;color:#111;text-align:center;line-height:1.55">
-      <p style="margin:0 0 .4em;font-weight:800;font-size:1.2rem">Estoy en fase de conversaciones iniciales</p>
-      <p style="margin:0">Ahora mismo es así de sencillo. Sin formularios y sin compromiso.</p>
-    </div>
-    <ol class="ruta">
-      <li class="rev" style="--i:1"><h3>Me escribes</h3><p>A hola@reiniciarse50.com o por Messenger en Facebook. Con dos líneas basta.</p></li>
-      <li class="rev" style="--i:2"><h3>Te contesto</h3><p>Yo mismo, en un máximo de 48 horas hábiles.</p></li>
-      <li class="rev" style="--i:3"><h3>Si quedamos, hablamos</h3><p>Una videollamada por Zoom de 15 minutos como máximo. No se graba.</p></li>
-    </ol>
   </div>
 </section>
 
@@ -622,11 +614,28 @@ footer strong{color:#fff}
     <details><summary>No me gusta hablar de mis cosas. ¿Tengo que contarlo todo?</summary><p>No. Cuentas lo que quieras, a tu ritmo. Nadie más tiene por qué enterarse.</p></details>
     <details><summary>¿Se graba la llamada?</summary><p>Nunca. Ahora mismo tampoco guardo notas. Si algún día las tomo, será solo con tu permiso por escrito.</p></details>
     
-    <details><summary>Estoy en un mal momento de verdad. ¿Esto me sirve?</summary><p>Si llevas semanas sin poder con el día a día, si piensas en hacerte daño, si bebes más de la cuenta o el dolor es más fuerte que las ganas, primero necesitas a un profesional. Llama al 024 (24 horas, gratis) o pide cita con tu médico de cabecera. Después, si quieres, hablamos.</p></details>
+    <details><summary>Estoy en un mal momento de verdad. ¿Esto me sirve?</summary><p>Si llevas semanas sin poder con el día a día, si bebes más de la cuenta o el dolor es más fuerte que las ganas, primero necesitas a un profesional. Pide cita con tu médico de cabecera; si es urgente, tienes los teléfonos al pie de esta página. Después, si quieres, hablamos.</p></details>
     </div>
   </div>
 </section>
 
+
+<section class="ruta-sec" id="como">
+  <div class="wrap">
+    <h2 class="rev">Si prefieres hablarlo aparte</h2>
+    <div class="aviso-fase" style="max-width:760px;margin:1.4rem auto 2rem;padding:1.2rem 1.5rem;border:1px solid #C9C9C2;border-radius:14px;background:#F4F4F1;color:#111;text-align:center;line-height:1.55">
+      <p style="margin:0 0 .4em;font-weight:800;font-size:1.2rem">Estoy en fase de conversaciones iniciales</p>
+      <p style="margin:0 0 .6em">Quiero poner en marcha una asesoría para echar una mano a hombres que están en circunstancias como las que yo he vivido.</p>
+      <p style="margin:0">Si prefieres contármelo a mí, es así de sencillo: sin formularios y sin compromiso.</p>
+    </div>
+    <ol class="ruta">
+      <li class="rev" style="--i:1"><h3>Me escribes</h3><p>A hola@reiniciarse50.com o por Messenger en Facebook. Con dos líneas basta.</p></li>
+      <li class="rev" style="--i:2"><h3>Te contesto</h3><p>Yo mismo, en un máximo de 48 horas hábiles.</p></li>
+      <li class="rev" style="--i:3"><h3>Si quedamos, hablamos</h3><p>Una videollamada por Zoom de 15 minutos como máximo. No se graba.</p></li>
+    </ol>
+    <div class="test-inv rev"><h3>¿Quieres empezar por un test corto?</h3><p>20 frases, unos 3 minutos. Ves unas pinceladas al momento y, si quieres, recibes el resultado completo en tu correo.</p><a class="btn borde" href="cuestionario.html" data-goatcounter-click="boton-test">Hacer el test</a></div>
+    </div>
+</section>
 
 <section class="contacto-sec" id="contacto">
   <div class="wrap contacto-caja">
@@ -638,7 +647,7 @@ footer strong{color:#fff}
     </div>
     <div class="contacto-acc rev">
       <h3>¿No sabes cómo empezar?</h3>
-      <p>Vale con algo como «He visto tu web y me veo en alguna de esas frases».</p>
+      <p>Vale con algo como «He visto tu web y me veo en una situación parecida».</p>
       <a class="btn" href="mailto:hola@reiniciarse50.com" data-goatcounter-click="boton-escribeme">Escríbeme</a>
     </div>
   </div>
@@ -661,7 +670,7 @@ const CONFIG = {
   FORM_ENDPOINT: "https://formspree.io/f/mgavdbol",                    // p. ej. https://formspree.io/f/xxxxxxx ; vacío = se abre el correo del visitante
   CORREO_DESTINO: "hola@reiniciarse50.com",
   CAL_URL: "",                          // enlace de Cal.com; vacío = no se muestra
-  PRECIO: "390 €"                       // precio del acompañamiento de seis semanas (propuesta a confirmar)
+  PRECIO: ""
 };
 
 /* ---------- PUERTAS ---------- */
@@ -678,12 +687,12 @@ const PUERTAS = {
     frase:"Arrancas mejor en contacto con los demás: hablar te da ganas."},
   movimiento:{n:"Movimiento", web:"Necesitas ponerte en forma: pasear, andar, practicar deporte.",
     frase:"Te pones en marcha con el cuerpo: cuando te mueves, lo demás se ordena."},
-  manos:{n:"Manos", web:"Hay cosas que quieres hacer por ti mismo para sentirte mejor: arreglar algo, plantar, cambiar una bombilla.",
-    frase:"Te sienta bien hacer algo tangible y ver el resultado."},
+  manos:{n:"Manos", web:"Hay cosas que quieres hacer por ti mismo para estar mejor: arreglar algo, plantar, cambiar una bombilla.",
+    frase:"Te va bien hacer algo tangible y ver el resultado."},
   aprender:{n:"Aprender", web:"Tienes inquietudes y te gustaría aprender algo sobre ellas.",
     frase:"Te mueve la curiosidad: entender algo nuevo te da ganas de seguir."},
   crear:{n:"Crear", web:"Necesitas imaginar y crear: escribir, dibujar, moldear.",
-    frase:"Te sienta bien sacar algo de dentro y terminarlo."},
+    frase:"Te va bien sacar algo de dentro y terminarlo."},
   ayudar:{n:"Ayudar", web:"Ves que vales cuando ayudas a alguien.",
     frase:"Te pones en marcha cuando sirves a alguien."}
 };

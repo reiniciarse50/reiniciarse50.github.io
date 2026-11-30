@@ -2,1039 +2,213 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuestionario | Reiniciarse a los 50</title>
-<meta name="description" content="Acompañamiento práctico, de igual a igual, para hombres de 50 años en adelante que sienten que su vida se ha quedado estancada. Empieza con un cuestionario de unos ocho minutos. No es terapia ni coaching.">
-<meta name="theme-color" content="#ffffff">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Reiniciarse a los 50, con Rafael Ahumada">
-<meta property="og:description" content="De no estar bien a estar bien. Acompañamiento práctico para hombres de 50 en adelante.">
-
+<meta name="robots" content="noindex">
+<title>Test corto · Reiniciarse a los 50</title>
+<meta name="description" content="Test corto y gratuito, de 20 frases, para hombres de 50 en adelante.">
+<link rel="canonical" href="https://reiniciarse50.com/cuestionario.html">
 <style>
-@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:600;font-display:swap;src:url(bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url(bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(inter-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(inter-latin-700-normal.woff2) format("woff2")}
-:root{
-  --medianoche:#0B1430;   /* fondo oscuro */
-  --indigo:#1E2A78;       /* color de marca */
-  --amanecer:#FF6B3D;     /* acción y acento */
-  --sol:#FFC857;          /* detalle cálido */
-  --cielo:#EEF2FF;        /* fondo claro */
-  --tinta:#0F1A3A;        /* texto */
-  --gris:#525C80;         /* texto secundario */
-  --linea:#D5DCF2;
-  --error:#B3261E;
-  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-}
+:root{--medianoche:#111;--indigo:#111;--amanecer:#111;--sol:#111;--cielo:#F4F4F1;--tinta:#111;--gris:#57575A;--linea:#DCDCD6;--error:#B3261E;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--tinta);font:18px/1.6 var(--sans)}
 a{color:var(--indigo)}
-img,svg{max-width:100%}
 :focus-visible{outline:3px solid var(--amanecer);outline-offset:3px}
-.wrap{width:min(100% - 32px,1120px);margin-inline:auto}
-.narrow{width:min(100% - 32px,760px);margin-inline:auto}
-h1,h2,h3{font-family:var(--display);margin:0 0 .5em;line-height:1.05;letter-spacing:-.02em}
-h1{font-size:clamp(2.5rem,7.4vw,5rem);font-weight:800;color:#fff}
-h2{font-size:clamp(2rem,4.8vw,3.2rem);font-weight:800}
-h3{font-size:1.3rem;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(100% - 32px,780px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);margin:0 0 .5em;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,6.4vw,3.4rem);font-weight:800;color:#fff}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800}
+h3{font-size:1.2rem;font-weight:800}
 p{margin:0 0 1em}
-.lead{font-size:clamp(1.1rem,2.2vw,1.35rem);line-height:1.5;max-width:36em}
-section{padding:clamp(56px,9vw,120px) 0}
-
-/* botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--amanecer);color:var(--medianoche);font:700 1.02rem/1 var(--sans);padding:1.05em 1.7em;border:0;border-radius:999px;cursor:pointer;text-decoration:none;min-height:54px;transition:transform .15s,background .15s}
-.btn:hover{background:#ff8058}
-.btn:active{transform:scale(.98)}
-.btn.claro{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
-.btn.claro:hover{background:rgba(255,255,255,.12)}
-.btn.borde{background:transparent;color:var(--indigo);box-shadow:inset 0 0 0 2px var(--indigo)}
-.btn.borde:hover{background:var(--cielo)}
-.btn[disabled]{opacity:.5;cursor:not-allowed}
-
-/* cabecera */
-header.top{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .25s,box-shadow .25s}
-header.top.solid{background:rgba(11,20,48,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.marca{font:800 1.15rem/1.1 var(--display);color:#fff;text-decoration:none;letter-spacing:-.01em}
-.marca small{display:block;font:500 .78rem/1.3 var(--sans);opacity:.75;letter-spacing:0}
-header.top .btn{min-height:44px;padding:.75em 1.3em;font-size:.95rem}
-
-/* hero */
-.hero{position:relative;background:var(--medianoche);color:#fff;padding:0;overflow:hidden;min-height:min(100svh,860px);display:flex;align-items:flex-end}
-.hero-arte{position:absolute;inset:0}
-.hero-arte svg{width:100%;height:100%;display:block}
-.hero .contenido{position:relative;z-index:2;padding:clamp(120px,22vh,200px) 0 clamp(48px,8vw,90px)}
-.hero .lema{font:600 clamp(1.4rem,3.4vw,2.2rem)/1.2 var(--display);color:var(--sol);margin:0 0 .2em}
-.hero .lema2{font:600 clamp(1.1rem,2.4vw,1.5rem)/1.3 var(--display);color:#fff;margin:0 0 1.1em;text-shadow:0 1px 18px rgba(11,20,48,.7)}
-.hero h1{margin-bottom:.12em;max-width:13em;text-shadow:0 2px 30px rgba(11,20,48,.55)}
-.hero .lead{color:#E3E8FB;margin-top:.8em;text-shadow:0 1px 18px rgba(11,20,48,.7)}
-.hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.8em}
-.sol-anim{animation:sube 2.6s cubic-bezier(.2,.7,.2,1) both}
-@keyframes sube{from{transform:translateY(190px)}to{transform:translateY(0)}}
-.cielo-anim{animation:brilla 2.6s ease-out both}
-@keyframes brilla{from{opacity:.15}to{opacity:1}}
-
-/* te suena */
-.suena{background:var(--cielo)}
-.frases{display:grid;gap:14px;margin-top:2em}
-@media(min-width:760px){.frases{grid-template-columns:1fr 1fr 1fr}}
-.frase{background:#fff;border-radius:22px;padding:26px 24px;font:600 1.2rem/1.35 var(--display);letter-spacing:-.01em;box-shadow:0 10px 30px -22px rgba(30,42,120,.5)}
-.frase::before{content:"“";display:block;font:800 3.2rem/.6 var(--display);color:var(--amanecer);margin-bottom:.15em}
-
-/* qué es */
-.dos{display:grid;gap:22px;margin-top:2em}
-@media(min-width:800px){.dos{grid-template-columns:1fr 1fr}}
-.caja{border-radius:26px;padding:clamp(24px,4vw,40px)}
-.caja.si{background:var(--indigo);color:#fff}
-.caja.si h3{color:var(--sol)}
-.caja.no{background:var(--cielo)}
-.caja ul{margin:0;padding:0;list-style:none}
-.caja li{position:relative;padding-left:32px;margin-bottom:.9em}
-.caja li::before{content:"";position:absolute;left:0;top:.5em;width:16px;height:16px;border-radius:50%}
-.caja.si li::before{background:var(--sol)}
-.caja.no li::before{background:transparent;box-shadow:inset 0 0 0 3px var(--gris)}
-
-/* ruta */
-.ruta-sec{background:var(--medianoche);color:#fff}
-.ruta-sec h2{color:#fff}
-.ruta-sec .lead{color:#C9D2F5}
-.ruta{list-style:none;margin:2.6em 0 0;padding:0;display:grid;gap:14px;counter-reset:r}
-.ruta li{counter-increment:r;position:relative;background:rgba(255,255,255,.07);border-radius:22px;padding:26px 24px 24px;border-top:4px solid var(--amanecer)}
-.ruta li::before{content:counter(r);display:block;font:800 2.6rem/1 var(--display);color:var(--sol);margin-bottom:.3em}
-.ruta li p{margin:0;color:#D6DDF8;font-size:1rem;line-height:1.5}
-.ruta h3{color:#fff;font-size:1.15rem}
-@media(min-width:960px){
-  .ruta{grid-template-columns:repeat(5,1fr);align-items:stretch;gap:14px}
-}
-.grupo{margin-top:2.4em;padding:22px 26px;border-radius:22px;background:linear-gradient(120deg,rgba(255,107,61,.22),rgba(255,200,87,.14));max-width:44em}
-
-/* puertas */
-.puertas-grid{display:grid;gap:14px;margin-top:2.2em}
-@media(min-width:620px){.puertas-grid{grid-template-columns:1fr 1fr}}
-@media(min-width:980px){.puertas-grid{grid-template-columns:repeat(3,1fr)}}
-.puerta{background:var(--cielo);border-radius:22px;padding:24px}
-.puerta svg{width:44px;height:44px;stroke:var(--indigo);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-bottom:.6em}
-.puerta p{margin:0;color:var(--gris);font-size:1rem;line-height:1.5}
-
-/* sobre mí */
-.sobre-sec{background:var(--indigo);color:#fff}
-.sobre-sec h2{color:#fff}
-.sobre{display:grid;gap:34px}
-@media(min-width:900px){.sobre{grid-template-columns:1fr 1.25fr;gap:70px;align-items:start}}
-.cita{font:800 clamp(1.7rem,3.8vw,2.6rem)/1.15 var(--display);letter-spacing:-.02em}
-.cita span{color:var(--sol)}
-
-/* cuestionario */
-.cuest-sec{background:var(--cielo)}
-.cuest-cab{margin-bottom:1.6em}
-.marco{background:#fff;border-radius:28px;padding:clamp(22px,4vw,44px);box-shadow:0 30px 60px -40px rgba(30,42,120,.6)}
-.progreso{display:flex;align-items:center;gap:14px;margin-bottom:26px;font-weight:600;font-size:.95rem;color:var(--gris)}
-.barra-prog{flex:1;height:8px;background:var(--linea);border-radius:99px;overflow:hidden}
-.barra-prog i{display:block;height:100%;width:25%;background:var(--amanecer);border-radius:99px;transition:width .35s}
-.paso h3.tit{font-size:clamp(1.5rem,3.4vw,2rem);margin-bottom:.3em}
-.paso:focus{outline:none}
-.ayuda{color:var(--gris);font-size:.98rem;margin:0 0 1.2em}
-label.campo,.campo-l{display:block;font-weight:600;margin-bottom:.4em}
-.opc{font-weight:400;color:var(--gris)}
-input[type=text],input[type=email],textarea,select{width:100%;font:inherit;padding:.8em .95em;border:2px solid #A8B3D6;border-radius:14px;background:#fff;color:var(--tinta);min-height:54px}
-textarea{min-height:112px;resize:vertical}
-input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--amanecer);outline-offset:1px;border-color:var(--indigo)}
-.fila{margin-bottom:20px}
-.dosc{display:grid;gap:20px}
-@media(min-width:700px){.dosc{grid-template-columns:1fr 1fr}}
-.err{color:var(--error);font-weight:600;font-size:.95rem;margin:.45em 0 0;display:none}
-.invalid>.err,.invalid .err.dentro{display:block}
-.invalid input[type=text],.invalid input[type=email],.invalid textarea{border-color:var(--error)}
-
-/* áreas + radar vivo */
-.areas-layout{display:grid;gap:24px}
-@media(min-width:860px){.areas-layout{grid-template-columns:1.1fr .9fr;align-items:start}}
-.area{padding:12px 0;border-bottom:1px solid var(--linea);display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center}
-.area:last-child{border-bottom:0}
-.area strong{font-size:1.05rem}
-.area output{font:800 1.6rem/1 var(--display);color:var(--indigo);min-width:2ch;text-align:right}
-.area .desc{grid-column:1/-1;font-size:.92rem;color:var(--gris)}
-.area input[type=range]{grid-column:1/-1;width:100%;height:44px;accent-color:var(--amanecer);margin:0}
-.radar-caja{background:var(--cielo);border-radius:22px;padding:14px;position:sticky;top:84px}
-.radar-caja svg{display:block;width:100%;height:auto}
-
-/* esto o aquello */
-.par{border:0;padding:0;margin:0 0 22px}
-.par legend{font-weight:600;padding:0;margin-bottom:.5em}
-.par .dos-op{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.op{position:relative}
-.escala{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.escala .op span{min-height:48px;padding:.4em;font-size:1.08rem}
-.esc-ext{display:flex;justify-content:space-between;font-size:.8rem;color:#57575A;margin-top:4px}
-.esp{margin:0 0 20px}
-.esp-t{font-weight:700;margin:0}
-.esp-barra{position:relative;height:8px;background:#E3E3DE;border-radius:99px;margin:.9em 0 .5em}
-.esp-barra i{position:absolute;top:-6px;width:20px;height:20px;border-radius:50%;background:#111;transform:translateX(-50%)}
-.esp-ext{display:flex;justify-content:space-between;gap:12px;font-size:.82rem;color:#57575A}
-.esp-txt{margin:.5em 0 0;font-size:.98rem;line-height:1.45}
-.aviso-ini{margin-top:1em;padding:14px 18px;border-left:4px solid #111;background:#F4F4F1;border-radius:8px;font-size:1rem;line-height:1.5;max-width:40em}
-.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
-.op span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:64px;padding:.7em .8em;border:2px solid #A8B3D6;border-radius:16px;font-weight:600;line-height:1.25;transition:background .15s,border-color .15s}
-.op input:checked+span{background:var(--indigo);border-color:var(--indigo);color:#fff}
-.op input:focus-visible+span{outline:3px solid var(--amanecer);outline-offset:2px}
-.par.invalid legend{color:var(--error)}
-.par.invalid .op span{border-color:var(--error)}
-
-.cuatro-op{display:grid;gap:10px}
-.cuatro-op .op span{justify-content:flex-start;text-align:left;min-height:56px}
-.radios{display:flex;flex-wrap:wrap;gap:10px}
-.radios .op span{min-height:52px;padding:.6em 1.2em}
-.check{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px;font-size:1rem;line-height:1.5}
-.check input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--indigo)}
-.nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
-.resumen-error{display:none;background:#FDECEA;border:2px solid var(--error);color:#5c1510;padding:14px 16px;border-radius:14px;margin-bottom:20px;font-weight:600}
-.resumen-error.on{display:block}
-.aviso-crisis{background:var(--cielo);border-radius:16px;padding:14px 18px;font-size:.98rem;margin-top:22px}
-.legal{font-size:.9rem;color:var(--gris);margin-top:16px}
-
-/* resultado */
-#resultado{display:none}
-#resultado.on{display:block}
-.res{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(30,42,120,.6)}
-.res-cab{background:var(--medianoche);color:#fff;padding:clamp(24px,4vw,44px)}
-.res-cab h2{color:#fff;margin-bottom:.2em;font-size:clamp(1.9rem,4.4vw,2.8rem)}
-.res-cab p{color:#C9D2F5;margin:0}
-.res-cab .perfil-nombre{font:800 clamp(1.6rem,4vw,2.4rem)/1.1 var(--display);color:var(--sol);margin:.5em 0 .3em}
-.res-cuerpo{padding:clamp(24px,4vw,44px);display:grid;gap:34px}
-@media(min-width:860px){.res-cuerpo{grid-template-columns:1fr 1fr}}
-.res-cuerpo h3{margin-bottom:.4em}
-.res-cuerpo .radar-caja{position:static}
-.pasitos{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-.pasitos li{background:var(--cielo);border-radius:16px;padding:14px 16px 14px 48px;position:relative;font-size:1rem;line-height:1.45}
-.pasitos li::before{content:"";position:absolute;left:16px;top:18px;width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 3px var(--amanecer)}
-.rasgos{display:flex;flex-wrap:wrap;gap:8px;margin:.8em 0 0;padding:0;list-style:none}
-.rasgos li{background:var(--indigo);color:#fff;border-radius:99px;padding:.35em .9em;font-size:.92rem;font-weight:600}
-.nota-area{margin-top:1em;font-size:1rem}
-.pasitos.fav li::before{background:var(--sol);box-shadow:none}
-.res-pie{padding:0 clamp(24px,4vw,44px) clamp(24px,4vw,44px)}
-.nota{font-size:.92rem;color:var(--gris)}
-
-/* faq */
-.faq-sec{background:var(--medianoche);color:#fff}
-.faq-sec h2{color:#fff}
-details{border-bottom:1px solid rgba(255,255,255,.18)}
-summary{cursor:pointer;font:700 1.2rem/1.35 var(--display);padding:20px 40px 20px 0;list-style:none;position:relative;letter-spacing:-.01em}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:14px;font:400 2rem/1 var(--sans);color:var(--sol);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin:0 0 1.2em;max-width:40em;color:#D6DDF8}
-
-.priv-sec{background:#fff}
-.priv-sec ul{padding-left:1.1em}
-footer{background:#070E22;color:#AEB8DB;padding:34px 0 60px;font-size:.95rem}
-footer a{color:var(--sol)}
-footer .wrap{display:grid;gap:10px}
-
-
-/* menú */
-.menu{display:none}
-@media(min-width:980px){
-  .menu{display:flex;gap:26px;margin-left:auto;margin-right:8px}
-  .menu a{color:#E3E8FB;text-decoration:none;font-weight:600;font-size:.98rem}
-  .menu a:hover{color:var(--sol)}
-}
-@media(max-width:520px){
-  .marca small{display:none}
-  .marca{font-size:1rem;white-space:nowrap}
-  header.top .btn{padding:.7em .9em;font-size:.82rem;min-height:42px;white-space:nowrap}
-}
-/* hero móvil: botones antes del texto largo */
-.hero .contenido{display:flex;flex-direction:column;align-items:flex-start}
-.hero .lead{order:5}
-.hero .acciones{order:4;margin-top:1.2em;margin-bottom:.4em}
-@media(max-width:700px){
-  .hero{min-height:0}
-  .hero .contenido{padding-top:112px;padding-bottom:40px}
-  .hero .lead{font-size:1.02rem}
-  .hero .acciones{width:100%}
-  .hero .acciones .btn{flex:1 1 100%}
-}
-@media(min-width:701px){.hero .acciones{order:9;margin-top:1.8em}}
-.fondo-cielo{background:var(--cielo)}
-.fondo-cielo .caja.no{background:#fff}
-/* esperanza de vida */
-.linea-vida{margin:2.2em 0 1.6em;max-width:44em}
-.lv-barra{position:relative;height:22px;border-radius:99px;background:var(--linea);overflow:hidden}
-.lv-barra i{position:absolute;inset:0 auto 0 0;background:var(--indigo);border-radius:99px 0 0 99px}
-.lv-barra b{position:absolute;inset:0 0 0 auto;background:linear-gradient(90deg,var(--amanecer),var(--sol))}
-.lv-etq{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;font-weight:600;margin-top:.6em;color:var(--gris)}
-.lv-etq span:nth-child(2){color:var(--indigo)}
-.lv-leyenda{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.95rem;margin-top:.8em}
-.lv-leyenda span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-2px}
-.lv-leyenda .v::before{background:var(--indigo)}
-.lv-leyenda .q::before{background:var(--amanecer)}
-.fuente{font-size:.85rem;color:var(--gris)}
-/* quién soy: foto */
-.retrato{margin:0 0 1.4em;max-width:340px}
-.retrato img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:26px;box-shadow:0 24px 50px -28px rgba(0,0,0,.6)}
-/* contacto */
-.contacto-sec{background:#fff}
-.contacto-caja{display:grid;gap:24px;align-items:center}
-@media(min-width:860px){.contacto-caja{grid-template-columns:1.2fr 1fr;gap:60px}}
-.correo-gr{font:800 clamp(1.3rem,3.6vw,2rem)/1.2 var(--display);word-break:break-all}
-.contacto-acc{background:var(--cielo);border-radius:24px;padding:clamp(22px,4vw,36px)}
-footer .wrap.f{grid-template-columns:1fr}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
-
-
-/* ===== v2 editorial: menos "plantilla de IA", más cercano a Jamie Robins ===== */
-:root{--cielo:#F3EEE6;--linea:#D9D2C5}
-body{background:#FAF7F2}
-h2{font-weight:600;letter-spacing:-.025em}
-.btn,header.top .btn{border-radius:6px}
-.hero{background:#0B1430}
-.hero .lema,.hero .lema2,.hero .lead,.hero h1{text-shadow:none}
-.hero .contenido{padding-bottom:190px!important;max-width:860px;margin-left:max(16px,calc((100vw - 1120px)/2))}
-.suena{background:#FAF7F2}
-.frases{grid-template-columns:1fr!important;max-width:44em;gap:0;margin-top:1.6em}
-.frase{background:none;box-shadow:none;border-radius:0;border-top:1px solid var(--linea);padding:20px 0;font:600 clamp(1.25rem,2.6vw,1.6rem)/1.3 var(--display);margin:0}
-.frase:last-child{border-bottom:1px solid var(--linea)}
-.frase::before{content:"";display:inline-block;width:28px;height:3px;background:var(--amanecer);vertical-align:middle;margin-right:16px;font-size:0}
-.vida-sec,.contacto-sec{background:#fff}
-.fondo-cielo{background:var(--cielo)}
-.fondo-cielo .caja.no{background:transparent;border:1px solid #BFB6A4;border-radius:8px}
-.caja,.ruta li,.marco,.res,.contacto-acc,.pasitos li,.aviso-crisis,.resumen-error{border-radius:8px}
-.marco,.res{box-shadow:none;border:1px solid var(--linea)}
-.cuest-sec{background:var(--cielo)}
-.op span,input[type=text],input[type=email],textarea,select{border-radius:8px}
-.puertas-grid{gap:0 40px;margin-top:1.6em}
-@media(min-width:980px){.puertas-grid{grid-template-columns:repeat(2,1fr)}}
-.puerta{background:none;border-radius:0;border-top:1px solid var(--linea);padding:22px 0;display:grid;grid-template-columns:40px 1fr;column-gap:16px}
-.puerta svg{width:32px;height:32px;margin:0;grid-row:1/3}
-.puerta h3{margin:0 0 .15em}
-.retrato img{border-radius:6px;box-shadow:none}
-.lv-barra,.lv-barra i,.lv-barra b{border-radius:0}
-.lv-barra b{background:var(--amanecer)}
-.lv-barra{height:16px}
-.ruta li{background:rgba(255,255,255,.05);border-top-width:2px}
-
-
-/* ===== v3 monocromo: blanco, gris cálido y negro. Sin colorines ===== */
-:root{--cielo:#F4F4F1;--linea:#DCDCD6;--gris:#57575A;--tinta:#111;--indigo:#111;--amanecer:#111;--sol:#111;--medianoche:#111}
-body{background:#fff;color:#111}
-a{color:#111}
-:focus-visible{outline:3px solid #111;outline-offset:3px}
-.btn{background:#111;color:#fff}
+.top{background:var(--medianoche);padding:14px 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(100% - 32px,780px)}
+.top a{color:#fff;font:800 1.1rem var(--display);text-decoration:none}
+.top small{color:#C7C7C2;font-size:.9rem}
+.ayuda{background:#FFF3D6;border-bottom:3px solid var(--amanecer);padding:10px 0;font-size:.98rem}
+.ayuda .wrap{text-align:center}
+.hero{background:var(--medianoche);color:#fff;padding:clamp(36px,7vw,70px) 0 clamp(34px,6vw,56px)}
+.hero .lead{font-size:1.2rem;color:#333;max-width:34em}
+section{padding:clamp(34px,6vw,60px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--amanecer);color:var(--medianoche);font:700 1.05rem/1 var(--sans);padding:1.05em 1.7em;border:0;border-radius:999px;cursor:pointer;text-decoration:none;min-height:52px}
 .btn:hover{background:#333}
-.btn.claro,.btn.borde{background:transparent;color:#111;box-shadow:inset 0 0 0 2px #111}
-.btn.claro:hover,.btn.borde:hover{background:#111;color:#fff}
-header.top,header.top.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--linea)}
-.marca{color:#111}
-.menu a{color:#111!important}
-.menu a:hover{color:#57575A!important}
-/* portada tipográfica, sin ilustración */
-.hero{background:#fff;color:#111;min-height:0;border-bottom:1px solid var(--linea)}
-.hero-arte{display:none}
-.hero .contenido{padding:150px 0 72px!important}
-.hero h1{color:#111;font-size:clamp(2.6rem,8vw,6rem);letter-spacing:-.035em;max-width:11em}
-.hero .lema{color:#111;font-weight:600}
-.hero .lema2{color:#57575A;text-shadow:none}
-.hero .lead{color:#333}
-@media(max-width:700px){.hero .contenido{padding:104px 0 48px!important}}
-/* secciones: blanco / gris cálido alternos */
-.suena,.gris-sec,.fondo-cielo,.cuest-sec,.contacto-sec{background:var(--cielo)}
-.vida-sec,.ruta-sec,.sobre-sec,.faq-sec,.priv-sec{background:#fff;color:#111}
-.frase::before{background:#111}
-.frase{border-color:#C9C9C2}
-.fondo-cielo .caja.no{background:#fff;border:1px solid #C9C9C2}
-.lv-barra{background:#E4E4DF}
-.lv-barra i{background:#111}
-.lv-barra b{background:#B9B9B2}
-.lv-etq span:nth-child(2){color:#111}
-.lv-leyenda .v::before{background:#111}
-.lv-leyenda .q::before{background:#B9B9B2}
-.ruta-sec h2,.faq-sec h2,.sobre-sec h2{color:#111}
-.ruta-sec .lead{color:#57575A}
-.ruta li{background:#fff;border:1px solid var(--linea);border-top:3px solid #111}
-.ruta li::before{color:#111}
-.ruta h3{color:#111}
-.ruta li p{color:#57575A}
-.puerta svg{stroke:#111}
-.puerta p{color:#57575A}
-/* quién soy: cita + foto a la izquierda, biografía a la derecha */
-.sobre-sec{color:#111}
-.sobre-izq{display:grid;gap:28px;align-content:start}
-.sobre-izq .retrato{margin:0;max-width:300px}
-.sobre-sec .sobre>div:last-child p{font-size:1.12rem;line-height:1.65}
-.cita{color:#111}
-.cita span{color:#111;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
-@media(min-width:900px){.sobre{grid-template-columns:1fr 1fr;gap:72px;align-items:center}}
-/* preguntas */
-details{border-color:var(--linea)}
-summary{color:#111}
-summary::after{color:#111}
-details p{color:#57575A}
-/* cuestionario */
-.marco,.res{background:#fff;border:1px solid var(--linea)}
-.barra-prog{background:#E4E4DF}
-.barra-prog i{background:#111}
-.op input:checked+span{background:#111;border-color:#111;color:#fff}
-.op span,input[type=text],input[type=email],textarea,select{border-color:#A8A8A1}
-input:focus-visible,textarea:focus-visible,select:focus-visible{border-color:#111}
-.check input{accent-color:#111}
-.aviso-crisis{background:var(--cielo)}
-.res-cab{background:#111}
-.res-cab .perfil-nombre{color:#fff;display:flex;align-items:center;gap:.4em}
-.perfil-punto{display:inline-block;width:.8em;height:.8em;border-radius:50%;flex:none}
-.perfil-col{font-weight:500;font-size:.6em;opacity:.8}
-.perfil-tend{margin:0 0 .6em;font-size:1.05rem}
-.perfil-aviso{margin-top:.8em!important;font-size:.92rem;opacity:.85}
-.cont{font-weight:600}
-.res-cab p{color:#D8D8D3}
-.rasgos li{background:#111}
-.pasitos li{background:var(--cielo)}
-.pasitos li::before{box-shadow:inset 0 0 0 3px #111}
-.pasitos.fav li::before{background:#111;box-shadow:none}
-.contacto-acc{background:#fff;border:1px solid var(--linea)}
-.correo-gr a{color:#111}
-footer{background:#111;color:#C7C7C2}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.borde{background:transparent;color:var(--indigo);box-shadow:inset 0 0 0 2px var(--indigo)}
+.btn.chico{min-height:42px;padding:.7em 1.2em;font-size:.95rem}
+.pasos{display:grid;gap:12px;margin:1.4em 0 0;padding:0;list-style:none;counter-reset:p}
+@media(min-width:700px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.pasos li{counter-increment:p;background:var(--cielo);border-radius:18px;padding:20px 20px 18px}
+.pasos li::before{content:counter(p);display:block;font:800 2rem/1 var(--display);color:var(--amanecer);margin-bottom:.2em}
+.pasos li p{margin:0;font-size:1rem;line-height:1.5}
+.normas{background:var(--cielo);border-radius:20px;padding:22px 26px}
+.normas ol{margin:.4em 0 0;padding-left:1.3em}
+.normas li{margin-bottom:.5em}
+form{display:grid;gap:14px;margin-top:1.2em}
+label{font-weight:700;display:block;margin-bottom:4px}
+input[type=email],input[type=text],textarea{width:100%;font:inherit;padding:14px 16px;border:2px solid var(--linea);border-radius:12px;background:#fff;color:var(--tinta)}
+input:focus,textarea:focus{border-color:var(--indigo);outline:none}
+textarea{min-height:140px;resize:vertical}
+.ayudita{font-size:.92rem;color:var(--gris);margin:4px 0 0}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:.98rem;font-weight:400}
+.chk input{width:24px;height:24px;margin-top:3px;flex:none}
+.msg{padding:14px 16px;border-radius:12px;margin:0}
+.msg.ok{background:#E7F6EC;border-left:6px solid #2E7D4F}
+.msg.err{background:#FDECEA;border-left:6px solid var(--error);color:#7A1812}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tarjeta{border:2px solid var(--linea);border-radius:18px;padding:20px 22px;margin:0 0 16px;background:#fff}
+.tarjeta.rafa{border-color:var(--amanecer);background:#F4F4F1}
+.tarjeta .quien{font-weight:700;margin:0 0 .3em}
+.tarjeta .cuando{font-weight:400;color:var(--gris);font-size:.9rem;margin-left:.5em}
+.tarjeta .texto{white-space:pre-wrap;margin:0 0 .8em;overflow-wrap:anywhere}
+.resp{margin:.8em 0 0 .6em;padding:12px 0 0 16px;border-left:4px solid var(--linea)}
+.resp .texto{margin:0 0 .4em}
+.nuevo{background:var(--cielo);border-radius:20px;padding:22px 24px;margin:0 0 26px}
+.video{margin:0 0 26px}
+.video video{display:block;width:100%;max-width:440px;height:auto;border-radius:14px;background:#111;margin:0 auto}
+footer{background:#111;color:#C7C7C2;padding:24px 0;font-size:.95rem}
+footer a{color:var(--sol)}
+.cuenta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6em}
+.sr{position:absolute;left:-9999px}
+/* blanco y negro, como la portada */
+.btn{color:#fff;border-radius:6px}
+.btn.borde{color:#111}
+.hero{background:#fff;color:#111;border-bottom:1px solid var(--linea);text-align:center}
+h1{color:#111}
+.hero h1{margin:0}
+.hero .lead{margin:.8em auto 0}
+.normas{border-radius:8px}
 footer a{color:#fff}
-footer strong{color:#fff}
-
-/* ===== v4: dos columnas, menos "blog" ===== */
-.hero .lead{font-size:1.02rem;line-height:1.55;color:#57575A;max-width:34em}
-.hero .lema2{font-size:clamp(1.15rem,2.6vw,1.6rem);color:#111}
-.dos{display:grid;gap:36px}
-@media(min-width:900px){.dos{grid-template-columns:1fr 1fr;gap:72px;align-items:start}.dos.centro{align-items:center}}
-.dos h2{margin-top:0}
-.frases{grid-template-columns:repeat(3,1fr)!important;max-width:none!important;gap:16px!important;margin-top:1.6em}
-@media(max-width:899px){.frases{grid-template-columns:1fr 1fr!important}}
-@media(max-width:560px){.frases{grid-template-columns:1fr!important}}
-.frase{background:#fff!important;border:1px solid #DAD9D2!important;border-radius:8px!important;padding:26px 24px 28px!important;font:600 1.15rem/1.35 var(--display)!important;letter-spacing:-.01em}
-.frase:last-child{border-bottom:1px solid #DAD9D2!important}
-.frase::before{content:"\201C"!important;display:block!important;width:auto!important;height:auto!important;background:none!important;margin:0 0 .1em!important;vertical-align:baseline;font:800 3.4rem/.7 var(--display)!important;color:#111}
-.vida-sec .linea-vida{max-width:none;margin:0 0 1.2em}
-.vida-sec .lead{margin-top:0}
-.vida-sec .lead+.lead{margin-top:1em}
-.dos-sec{background:var(--cielo)}
-.dos-sec .caja.no{background:#fff;border:1px solid #C9C9C2;margin-top:1.4em}
-.dos-sec .lead{font-size:1.05rem;color:#57575A}
-.dos-sec details:first-of-type{border-top:1px solid var(--linea)}
-.dos-sec summary{font-size:1.08rem;padding:16px 36px 16px 0}
-.sobre.dos{align-items:start}
-.sobre-izq .retrato{max-width:210px}
-.sobre-sec .sobre>div:last-child h2{margin-top:0}
-.sobre-sec .sobre>div:last-child p{font-size:1.05rem;line-height:1.6}
-.volver{display:inline-block;margin:0 0 1.2em;font-weight:600;color:#57575A;text-decoration:none}
-.volver:hover{color:#111}
-.cuest-sec{padding-top:120px}
-/* ===== v5: centrado como Jamie, vida con cifras, filas unificadas ===== */
-.hero .contenido{align-items:center!important;text-align:center;max-width:860px;margin-inline:auto}
-.hero h1{max-width:none}
-.hero .lead{margin-inline:auto;max-width:38em}
-.hero .acciones{justify-content:center}
-.suena .wrap>h2,.suena .wrap>.lead,.ruta-sec h2,.gris-sec h2,.gris-sec .lead{text-align:center;margin-inline:auto}
-.suena .wrap>.lead{margin-top:1.6em}
-.gris-sec .lead{max-width:34em}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);margin-bottom:2em}
-.stats div{padding:22px 16px 20px 0}
-.stats div+div{padding-left:20px;border-left:1px solid var(--linea)}
-.stats b{display:block;font:800 clamp(2.4rem,5vw,3.6rem)/1 var(--display);letter-spacing:-.03em}
-.stats span{display:block;font-size:.95rem;line-height:1.35;color:#57575A;margin-top:.5em}
-.filas{list-style:none;margin:1.2em 0 0;padding:0;border-top:1px solid var(--linea)}
-.filas li{position:relative;padding:16px 0 16px 34px;border-bottom:1px solid var(--linea);font:700 1.08rem/1.35 var(--display);letter-spacing:-.01em}
-.filas li::before{content:"\00D7";position:absolute;left:4px;top:11px;font:400 1.8rem/1 var(--sans)}
-.dos-sec h2{font-size:clamp(1.6rem,3vw,2.2rem)}
-.dos-sec .dos>div>.lead{margin-top:1.4em}
-.dos-sec details{border-bottom:1px solid var(--linea)}
-.dos-sec details:first-of-type{margin-top:1.2em}
-.sobre-sec .cita-top{text-align:center;max-width:22em;margin:0 auto 56px}
-.sobre-cuerpo{display:grid;gap:36px;align-items:center}
-@media(min-width:900px){.sobre-cuerpo{grid-template-columns:1fr 1.2fr;gap:72px}}
-.sobre-cuerpo .retrato{margin:0 auto;max-width:260px}
-.sobre-cuerpo h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-top:0}
-.contacto-sec{background:#fff}
-/* aparición al hacer scroll */
-.js .rev{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
-.js .rev.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .sol-anim,.cielo-anim{animation:none}
-  .js .rev{opacity:1;transform:none;transition:none}
-  .btn:active{transform:none}
-}
+.panel{border:2px solid #111;border-radius:8px;padding:20px 22px;margin-bottom:28px}
+.panel .fila{border-top:1px solid var(--linea);padding:12px 0}
+.panel .fila p{margin:0;overflow-wrap:anywhere}
+/* test */
+.hero p{margin:.8em auto 0;max-width:32em;color:var(--gris)}
+.barra{height:6px;background:#E4E4DF;border-radius:99px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:#111}
+.cuenta-t{font-size:.95rem;color:var(--gris);margin:10px 0 0}
+#frase{font-size:clamp(1.5rem,5vw,2rem);margin:.9em 0 .3em;min-height:2.3em}
+.escala{display:grid;gap:10px;margin:1.2em 0}
+@media(min-width:700px){.escala{grid-template-columns:repeat(5,1fr)}}
+.escala button{font:600 1rem var(--sans);min-height:56px;padding:10px 6px;border:2px solid var(--linea);border-radius:8px;background:#fff;color:#111;cursor:pointer}
+.escala button:hover,.escala button[aria-pressed=true]{border-color:#111}
+.escala button[aria-pressed=true]{background:#111;color:#fff}
+h2[tabindex="-1"]:focus,h2[tabindex="-1"]:focus-visible{outline:none}
+.caja-r{border:1px solid var(--linea);border-radius:8px;padding:24px;background:var(--cielo)}
+.caja-r p{font-size:1.15rem;margin:0}
+.trampa{position:absolute;left:-9999px}
+#inicio .btn{margin-top:.4em}
 </style>
 </head>
 <body>
-<style>
-#cerrado{position:fixed;inset:0;z-index:9999;background:rgba(11,20,48,.88);display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto}
-#cerrado .caja{background:#fff;max-width:560px;width:100%;border-radius:18px;padding:34px 30px;border-top:6px solid var(--amanecer);box-shadow:0 20px 60px rgba(0,0,0,.4)}
-#cerrado h2{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.15;margin:0 0 14px;color:var(--medianoche)}
-#cerrado p{margin:0 0 14px}
-#cerrado .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-</style>
-<div id="cerrado" role="dialog" aria-modal="true" aria-labelledby="cerrado-t">
-  <div class="caja">
-    <h2 id="cerrado-t">El cuestionario aún no está disponible</h2>
-    <p>Estoy empezando este proyecto y ahora mismo estoy en la fase de conversaciones iniciales. El cuestionario se abrirá cuando termine esta fase.</p>
-    <p>Si tienes cualquier duda, o quieres participar contándome cuáles son tus inquietudes o tus dificultades actuales, escríbeme a <a href="#" data-correo>hola@reiniciarse50.com</a> para concretar una charla sin compromiso, de 15 minutos como máximo.</p>
-    <p>Con esas primeras conversaciones voy aprendiendo y construyendo esto contigo.</p>
-    <div class="acciones">
-      <a class="btn" href="#" data-correo>Escribirme</a>
-      <a class="btn claro" href="index.html">Volver al inicio</a>
-    </div>
-  </div>
-</div>
-<header class="top" id="cab">
-  <div class="wrap">
-    <a class="marca" href="index.html">Reiniciarse a los 50<small>con Rafael Ahumada</small></a>
-    <nav class="menu" aria-label="Principal"><a href="index.html#como">Cómo funciona</a><a href="index.html#quien">Quién soy</a><a href="index.html#faq">Preguntas</a><a href="index.html#contacto">Contacto</a></nav>
-    <a class="btn claro" href="index.html">Volver</a>
-  </div>
-</header>
-
+<div class="top"><div class="wrap"><a href="index.html">← Reiniciarse a los 50</a></div></div>
 <main>
-<section class="cuest-sec" id="cuestionario">
-  <div class="narrow">
-    <div class="cuest-cab rev">
-      <a class="volver" href="index.html">← Volver a la portada</a>
-      <h2>Hacer el cuestionario</h2>
-      <p class="lead">Cinco pasos, unos ocho minutos. No hay respuestas buenas ni malas. Al final ves tu perfil en pantalla y te llega completo por correo en el momento.</p>
-      <p class="aviso-ini"><strong>Antes de empezar:</strong> puede que en alguna pregunta no te veas reflejado en ninguna respuesta, o que te encajen varias a la vez. Es normal. Elige siempre la más cercana a ti o la que harías antes. No es un examen: es solo un punto de partida para hablar.</p>
-    </div>
-
-    <div class="marco" id="marco">
-      <form id="form" novalidate>
-        <div class="progreso" aria-hidden="true"><span id="prog-txt">Paso 1 de 5</span><div class="barra-prog"><i id="prog-bar"></i></div></div>
-        <div class="resumen-error" id="resumen-error" role="alert" tabindex="-1"></div>
-
-        <div class="paso" data-paso="1" tabindex="-1">
-          <h3 class="tit">Tu vida ahora mismo</h3>
-          <p class="ayuda">Cinco preguntas. Elige la frase que más se parece a cómo estás <em>hoy</em>, no a cómo estabas. Tu mapa lo verás al final.</p>
-          <div id="areas"></div>
-        </div>
-
-        <div class="paso" data-paso="2" tabindex="-1" hidden>
-          <h3 class="tit">Cómo eres</h3>
-          <p class="ayuda">Cincuenta frases cortas, es la parte más larga. En cada una marca de 1 a 5 cuánto estás de acuerdo con que te describe: 1, nada de acuerdo; 5, total acuerdo. No hay respuestas buenas ni malas. Contesta lo primero que pienses.</p>
-          <p class="ayuda cont" id="cont-car" aria-live="polite">Llevas 0 de 50</p>
-          <div id="carac"></div>
-        </div>
-
-        <div class="paso" data-paso="3" tabindex="-1" hidden>
-          <h3 class="tit">Cómo te gustaría empezar</h3>
-          <p class="ayuda">Tres preguntas para que el primer paso sea a tu medida.</p>
-          <fieldset class="par" data-campo="puertas">
-            <legend>¿Por dónde te apetece empezar? Elige una o dos.</legend>
-            <div class="cuatro-op" id="puertas-ops"></div>
-          </fieldset>
-          <div id="pares"></div>
-        </div>
-
-        <div class="paso" data-paso="4" tabindex="-1" hidden>
-          <h3 class="tit">En tus palabras</h3>
-          <div class="fila" data-campo="ahora">
-            <label class="campo" for="ahora">¿Qué te ha traído aquí ahora mismo? Una frase basta.</label>
-            <textarea id="ahora"></textarea>
-            <p class="err">Escribe una frase sobre lo que te ha traído aquí. No hace falta que sea bonita.</p>
-          </div>
-          <fieldset class="par" data-campo="ganas">
-            <legend>Ahora mismo, ¿cuántas ganas tienes de cambiar algo?</legend>
-            <div class="cuatro-op" id="ganas-ops"></div>
-          </fieldset>
-        </div>
-
-        <div class="paso" data-paso="5" tabindex="-1" hidden>
-          <h3 class="tit">Dónde te contesto</h3>
-          <p class="ayuda">Último paso. Tu perfil completo te llega a tu correo en el momento de enviar, y te lo enseño también en pantalla.</p>
-          <div class="dosc">
-            <div class="fila" data-campo="nombre">
-              <label class="campo" for="nombre">Tu nombre de pila</label>
-              <input type="text" id="nombre" autocomplete="given-name">
-              <p class="err">Escribe tu nombre de pila para que sepa cómo dirigirme a ti.</p>
-            </div>
-            <div class="fila">
-              <label class="campo" for="edad">Edad <span class="opc">(opcional)</span></label>
-              <select id="edad">
-                <option value="">Prefiero no decirlo</option>
-                <option>Menos de 50</option><option>50 a 54</option><option>55 a 59</option><option>60 a 64</option><option>65 o más</option>
-              </select>
-            </div>
-          </div>
-          <div class="fila" data-campo="contacto">
-            <label class="campo" for="contacto">Tu correo (ahí te llega tu resultado)</label>
-            <input type="email" id="contacto" autocomplete="email" inputmode="email">
-            <p class="err">Necesito un correo válido para enviarte tu resultado. Por ejemplo: nombre@correo.com.</p>
-          </div>
-          <div class="fila" data-campo="c1">
-            <label class="check"><input type="checkbox" id="c1"><span>He leído la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que Rafael Ahumada use estos datos para enviarme mi resultado por correo y responderme.</span></label>
-            <p class="err">Marca esta casilla para que pueda usar tus datos y contestarte.</p>
-          </div>
-          <p class="legal">No hay cargo ni compromiso. Tu resultado te llega al momento y no te envío publicidad. No te pido datos de salud ni hace falta que me los cuentes.</p>
-        </div>
-
-        <div class="nav">
-          <button type="button" class="btn borde" id="atras" hidden>Atrás</button>
-          <button type="button" class="btn" id="siguiente">Siguiente</button>
-          <button type="submit" class="btn" id="enviar" hidden>Enviar y ver mi perfil</button>
-        </div>
-        <p class="aviso-crisis"><strong>Si ahora mismo piensas en hacerte daño</strong>, no esperes mi respuesta: llama al <strong>024</strong> (atención a la conducta suicida, gratuita, 24 horas) o al <strong>112</strong> si hay peligro inmediato.</p>
-      </form>
-    </div>
-
-    <div id="resultado" aria-live="polite" tabindex="-1"></div>
+<div class="hero"><div class="wrap"><h1>Un test corto sobre ti</h1><p>20 frases y unos 3 minutos. Al terminar ves unas pinceladas aquí mismo, sin dar ningún dato.</p></div></div>
+<section><div class="wrap">
+  <div id="inicio">
+    <p>Contesta pensando en cómo eres normalmente, no solo hoy. No hay respuestas buenas ni malas.</p>
+    <p class="ayudita">Es orientativo: no es un diagnóstico.</p>
+    <button class="btn" type="button" id="empezar">Empezar</button>
   </div>
-</section>
+  <div id="preguntas" hidden>
+    <div class="barra" aria-hidden="true"><i id="avance"></i></div>
+    <p class="cuenta-t" id="cuantas" aria-live="polite"></p>
+    <h2 id="frase" tabindex="-1"></h2>
+    <p>¿Hasta qué punto te describe?</p>
+    <div class="escala" id="escala" role="group" aria-labelledby="frase"></div>
+    <button class="btn borde chico" type="button" id="atras">Atrás</button>
+  </div>
+  <div id="resultado" hidden>
+    <div class="caja-r"><h2 id="r-titulo" tabindex="-1"></h2><p id="r-texto"></p></div>
+    <h2 style="margin-top:1.8em;font-size:1.4rem">Recibe el resultado completo</h2>
+    <p>Te lo enviamos al correo, rasgo a rasgo. Es gratis y es un único envío.</p>
+    <form id="f-res" novalidate>
+      <div><label for="r-nombre">Tu nombre de pila</label><input id="r-nombre" type="text" maxlength="30" autocomplete="given-name" required></div>
+      <div><label for="r-email">Tu correo</label><input id="r-email" type="email" maxlength="120" autocomplete="email" inputmode="email" required></div>
+      <div class="trampa" aria-hidden="true"><label for="r-web">No rellenes esto</label><input id="r-web" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="chk" for="r-ok"><input id="r-ok" type="checkbox"><span>Quiero recibir mi resultado y he leído la <a href="privacidad.html#test" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+      <p id="r-msg" class="msg" role="status" hidden></p>
+      <div><button class="btn" type="submit" id="r-btn">Recibir mi resultado completo</button></div>
+    </form>
+    <p style="margin-top:1.6em"><button class="btn borde chico" type="button" id="repetir">Repetir el test</button></p>
+  </div>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap f">
-    <div><strong style="color:#fff">Reiniciarse a los 50</strong> con Rafael Ahumada · <a href="#" data-correo>hola@reiniciarse50.com</a></div>
-    <nav aria-label="Información legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad y cookies</a></nav>
-    <div>Si estás en peligro, llama al 112. Si piensas en hacerte daño, al 024.</div>
-  </div>
-</footer>
-
+<footer><div class="wrap"><a href="index.html">Inicio</a> · <a href="privacidad.html#test">Privacidad</a> · <a href="aviso-legal.html">Aviso legal</a><br>Esto no es un servicio de terapia ni sanitario. En emergencias, 112; atención 024.</div></footer>
 <script>
-/* ---------- CONFIGURACIÓN (rellenar antes de publicar) ---------- */
-const CONFIG = {
-  FORM_ENDPOINT: "https://formspree.io/f/mgavdbol",                    // p. ej. https://formspree.io/f/xxxxxxx ; vacío = se abre el correo del visitante
-  CORREO_DESTINO: "hola@reiniciarse50.com",
-  WORKER_URL: "https://reiniciarse-resultado.reiniciarse50.workers.dev/",                       // Cloudflare Worker que envía al visitante su resultado por correo (vacío = se le dice que lo recibirá a mano)
-  CAL_URL: "",                          // no se muestra en pantalla: el enlace va solo por correo
-  TEST_ABIERTO: false,                  // false = ventana "aún no disponible" sobre el cuestionario (fase de conversaciones iniciales); true = abierto
-  PRECIO: "390 €"                       // precio del acompañamiento de seis semanas (propuesta a confirmar)
-};
-
-const AREAS = [
-  {id:"cuerpo",  n:"Cuerpo",           corto:"Cuerpo",   q:"¿Cómo te encuentras de cuerpo?",
-    ops:[["Me muevo poco y me noto más pesado y cansado de lo que quisiera",4],["Estoy bien: duermo, me muevo y tengo energía",9],["Voy tirando, pero sé que podría estar mejor",6],["Me cuesta hasta empezar el día",2]]},
-  {id:"gente",   n:"Gente",            corto:"Gente",    q:"¿Con quién hablas de verdad, no del tiempo ni del fútbol?",
-    ops:[["Con nadie o casi nadie",2],["Con una o dos personas, y me llega",7],["Con alguien, pero no de lo que me pesa",5],["Con varias personas, y me siento acompañado",9]]},
-  {id:"tiempo",  n:"Tiempo",           corto:"Tiempo",   q:"¿Cómo son tus días cuando no tienes obligaciones?",
-    ops:[["Se me hacen eternos y no sé qué hacer",2],["Tienen cosas que me gustan y me hacen estar a gusto",9],["Hago lo de siempre, casi sin pensarlo",4],["Los lleno, pero más por no pensar que por ganas",6]]},
-  {id:"trabajo", n:"Trabajo y dinero", corto:"Trabajo",  q:"¿Cómo estás con el trabajo y con llegar a fin de mes?",
-    ops:[["Con mucha presión: el trabajo o el dinero me agobian",2],["Bien: me da para vivir y no me quita el sueño",9],["Aguanto, pero ya no me llena o voy justo",5],["Sin trabajo o sin ingresos estables",3]]},
-  {id:"proyecto",n:"Proyecto",         corto:"Proyecto", q:"¿Hay algo por delante que te ilusione?",
-    ops:[["Sí, tengo algo en mente y me apetece ir a por ello",9],["Tengo ideas sueltas, pero no me decido",6],["Nada, y he dejado de pensar en ello",2],["Antes sí, ahora casi no",4]]}
-];
-const GANAS = [["Muchas: estoy listo para moverme",9],["Algunas: quiero probar si es posible",7],["Pocas: no sé si servirá de algo",4],["Casi ninguna, pero he llegado hasta aquí",2]];
-const TEXTO_AREA = {
-  cuerpo:   "el cuerpo. Suele ser buena noticia: se puede empezar por algo tan pequeño como caminar diez minutos.",
-  gente:    "la gente: sentirte acompañado y tener con quién hablar. Aquí suele estar el origen de muchas otras cosas, y también las mejores puertas de salida.",
-  tiempo:   "el tiempo: cómo pasan los días. Se cambia con pasos muy pequeños que ocupen un hueco concreto.",
-  trabajo:  "el trabajo y el dinero. Es un peso real. Lo veremos con calma y, si hace falta, te indico a quién acudir.",
-  proyecto: "no tener un proyecto por delante. No hace falta un gran plan: basta con encontrar algo pequeño que te apetezca."
-};
-
-/* ---------- PUERTAS ---------- */
-const ICONOS = {
-  gente:"<circle cx='8' cy='8' r='3'/><circle cx='17' cy='9' r='2.5'/><path d='M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 2-5 4-5s4 2 4 5'/>",
-  movimiento:"<path d='M3 20l6-9 4 5 3-4 5 8z'/><circle cx='17' cy='6' r='1.6'/>",
-  manos:"<circle cx='12' cy='12' r='3'/><path d='M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1'/>",
-  aprender:"<path d='M3 5h7a2 2 0 012 2v12a2 2 0 00-2-2H3zM21 5h-7a2 2 0 00-2 2v12a2 2 0 012-2h7z'/>",
-  crear:"<path d='M4 20l1-5L16 4l4 4L9 19zM14 6l4 4'/>",
-  ayudar:"<path d='M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z'/>"
-};
-const PUERTAS = {
-  gente:{n:"Gente", web:"Sientes que estás mejor relacionándote con los demás.",
-    frase:"Arrancas mejor en contacto con los demás: hablar te da ganas.",
-    rumbos:["Retomar el contacto con la gente que te hace bien.","Encontrar planes y sitios donde estar con otras personas."]},
-  movimiento:{n:"Movimiento", web:"Sientes que necesitas ponerte en forma: pasear, andar, practicar deporte.",
-    frase:"Te pones en marcha con el cuerpo: cuando te mueves, lo demás se ordena.",
-    rumbos:["Volver a moverte con regularidad y a tu ritmo.","Encontrar una forma de actividad física que no sea un trámite."]},
-  manos:{n:"Manos", web:"Sientes que hay cosas que quieres hacer por ti mismo para sentirte mejor: arreglar algo, plantar, cambiar una bombilla.",
-    frase:"Te sienta bien hacer algo tangible y ver el resultado.",
-    rumbos:["Ponerte con algo tangible que puedas terminar.","Recuperar el gusto de arreglar, cuidar o construir."]},
-  aprender:{n:"Aprender", web:"Sientes que tienes inquietudes y que te gustaría aprender algo sobre ellas.",
-    frase:"Te mueve la curiosidad: entender algo nuevo te da ganas de seguir.",
-    rumbos:["Dar salida a esa curiosidad que tienes aparcada.","Elegir algo que quieras entender mejor y darle un hueco."]},
-  crear:{n:"Crear", web:"Sientes que necesitas imaginar y crear: escribir, dibujar, moldear.",
-    frase:"Te sienta bien sacar algo de dentro y terminarlo.",
-    rumbos:["Dar forma a lo que llevas dentro.","Hacer algo tuyo y llegar a terminarlo."]},
-  ayudar:{n:"Ayudar", web:"Sientes que vales cuando ayudas a alguien.",
-    frase:"Te pones en marcha cuando sirves a alguien.",
-    rumbos:["Volver a sentirte útil para alguien.","Encontrar una manera de echar una mano que encaje contigo."]}
-};
-const ORDEN_PUERTAS = ["gente","movimiento","manos","aprender","crear","ayudar"];
-
-/* Web: rejilla de puertas */
-(document.getElementById("puertas-web")||{}).innerHTML = ORDEN_PUERTAS.map(k=>
-  '<div class="puerta rev"><svg viewBox="0 0 24 24" aria-hidden="true">'+ICONOS[k]+'</svg><h3>'+PUERTAS[k].n+'</h3><p>'+PUERTAS[k].web+'</p></div>').join("");
-
-/* ---------- CÓMO ERES: IPIP, marcadores Big Five de Goldberg (50 ítems, de dominio público, ipip.ori.org).
-   Traducción al español publicada en ipip.ori.org (Rodrigo de Oliveira), en su orden y redacción originales.
-   E extraversión, A amabilidad, C responsabilidad, N neuroticismo (el inverso de la estabilidad emocional), O intelecto/imaginación.
-   Último valor: 1 = ítem inverso. Los ítems de estabilidad emocional se puntúan aquí como neuroticismo (se invierten los dos redactados en positivo). ---------- */
-const CARAC = [
-  ["Soy el alma de la fiesta.","E",0],
-  ["Me preocupo poco por los demás.","A",1],
-  ["Siempre estoy preparado.","C",0],
-  ["Me estreso con facilidad.","N",0],
-  ["Tengo un vocabulario amplio.","O",0],
-  ["No hablo mucho.","E",1],
-  ["Me intereso por la gente.","A",0],
-  ["Dejo mis pertenencias en cualquier lado.","C",1],
-  ["Estoy relajado la mayor parte del tiempo.","N",1],
-  ["Me cuesta entender ideas abstractas.","O",1],
-  ["Me siento cómodo con la gente.","E",0],
-  ["Ofendo a la gente.","A",1],
-  ["Pongo atención en los detalles.","C",0],
-  ["Me preocupo por todo.","N",0],
-  ["Tengo mucha imaginación.","O",0],
-  ["Prefiero mantenerme al margen.","E",1],
-  ["Soy sensible hacia las emociones de otros.","A",0],
-  ["Soy desordenado.","C",1],
-  ["Rara vez me siento triste.","N",1],
-  ["No me interesan las ideas abstractas.","O",1],
-  ["Comienzo las conversaciones.","E",0],
-  ["No me interesan los problemas de otras personas.","A",1],
-  ["Realizo mis tareas inmediatamente.","C",0],
-  ["Me molesto fácilmente.","N",0],
-  ["Tengo excelentes ideas.","O",0],
-  ["No tengo mucho que decir.","E",1],
-  ["Tengo un corazón sensible.","A",0],
-  ["A menudo olvido poner las cosas en su lugar.","C",1],
-  ["Me disgusto con facilidad.","N",0],
-  ["No tengo una buena imaginación.","O",1],
-  ["En las fiestas hablo con muchas personas diferentes.","E",0],
-  ["En realidad no me intereso por los demás.","A",1],
-  ["Me gusta el orden.","C",0],
-  ["Cambio mucho de humor.","N",0],
-  ["Soy rápido para entender las cosas.","O",0],
-  ["No me gusta llamar la atención.","E",1],
-  ["Dedico tiempo a los demás.","A",0],
-  ["Evado mis obligaciones.","C",1],
-  ["Tengo cambios frecuentes de estado de ánimo.","N",0],
-  ["Utilizo palabras difíciles.","O",0],
-  ["No me importa ser el centro de atención.","E",0],
-  ["Siento las emociones de los otros.","A",0],
-  ["Hago un programa y lo sigo.","C",0],
-  ["Me irrito fácilmente.","N",0],
-  ["Dedico tiempo a reflexionar.","O",0],
-  ["Cuando estoy entre desconocidos me mantengo callado.","E",1],
-  ["Hago sentir cómoda a la gente.","A",0],
-  ["Soy perfeccionista en mi trabajo.","C",0],
-  ["Me siento triste frecuentemente.","N",0],
-  ["Estoy lleno de ideas.","O",0]
-];
-/* ---------- PERFILES: los cuatro temperamentos clásicos (Hipócrates y Galeno; Eysenck los relacionó con
-   extraversión × estabilidad emocional). Aquí se les da nombre y color propios. Corte en 3,0 (centro de la escala 1-5);
-   no hay baremo oficial. Si la persona queda cerca del centro en un eje, se añade una «tendencia» al perfil vecino. ---------- */
-const PERFILES = {
-  chispa:  {n:"Comunicador", color:"#E3A008", tinta:"#1A1A1A", cl:"amarillo", tmp:"sanguíneo",   frase:"Te cargas de energía con la gente: hablar, planear y estar en marcha te sienta bien."},
-  motor:   {n:"Director", color:"#C0392B", tinta:"#FFFFFF", cl:"rojo",     tmp:"colérico",    frase:"Tienes empuje y carácter: quieres que las cosas avancen y lo sientes todo con intensidad."},
-  remanso: {n:"Sostenedor", color:"#3F8F6B", tinta:"#FFFFFF", cl:"verde",    tmp:"flemático",   frase:"Eres tranquilo y constante: prefieres pocas cosas bien hechas a mucho ruido."},
-  faro:    {n:"Pensador", color:"#2F63A6", tinta:"#FFFFFF", cl:"azul",     tmp:"melancólico", frase:"Piensas y sientes hondo: notas lo que otros pasan por alto y te exiges mucho."}
-};
-function clasificar(car){
-  const E=car.E, S=6-car.N;
-  const q=(e,s)=> e>=3 ? (s>=3 ? "chispa":"motor") : (s>=3 ? "remanso":"faro");
-  const principal=q(E,S);
-  const dE=Math.abs(E-3), dS=Math.abs(S-3), UMBRAL=0.5;
-  let secundario=null;
-  if(Math.min(dE,dS)<UMBRAL){
-    secundario = dE<=dS ? q(E>=3?2.9:3.1,S) : q(E,S>=3?2.9:3.1);
-  }
-  return {principal, secundario, E, S};
+const CONFIG = { API: "https://reiniciarse50-foro.reiniciarse50.workers.dev" };   // dirección del Worker de la comunidad; vacío = no se puede enviar
+/* TEST CORTO: 20 frases del Mini-IPIP (Donnellan y otros, 2006), dominio público. La versión en español no está validada.
+   Los nombres de perfil son propios de la web y salen solo de dos rasgos: trato con la gente (E) y altibajos (N). */
+const T_FRASES = [
+ ["Soy el alma de la fiesta.","E",0],["Soy sensible hacia las emociones de otros.","A",0],["Realizo mis tareas inmediatamente.","C",0],["Tengo cambios frecuentes de estado de ánimo.","N",0],["Tengo mucha imaginación.","O",0],
+ ["No hablo mucho.","E",1],["No me interesan los problemas de otras personas.","A",1],["A menudo olvido poner las cosas en su lugar.","C",1],["Estoy relajado la mayor parte del tiempo.","N",1],["No me interesan las ideas abstractas.","O",1],
+ ["En las fiestas hablo con muchas personas diferentes.","E",0],["Las emociones de los demás me llegan.","A",0],["Me gusta el orden.","C",0],["Me disgusto con facilidad.","N",0],["Me cuesta entender ideas abstractas.","O",1],
+ ["Prefiero mantenerme al margen.","E",1],["En realidad no me intereso por los demás.","A",1],["Soy desordenado.","C",1],["Rara vez estoy triste.","N",1],["No tengo una buena imaginación.","O",1]];
+const T_NOMBRE = {chispa:"Comunicador",motor:"Director",remanso:"Sostenedor",faro:"Pensador"};
+const T_PINCELADA = {
+ chispa:"Según tus respuestas, tiendes a estar a gusto entre gente y a llevar el día con bastante calma.",
+ motor:"Según tus respuestas, tiendes a estar a gusto entre gente y a notar bastante los disgustos y los cambios de ánimo.",
+ remanso:"Según tus respuestas, tiendes a ser reservado y a llevar el día con bastante calma.",
+ faro:"Según tus respuestas, tiendes a ser reservado y a notar bastante los disgustos y los cambios de ánimo."};
+/* respuestas: 20 enteros de 1 a 5 */
+function tPuntuar(r){
+ const s={E:0,A:0,C:0,N:0,O:0};
+ T_FRASES.forEach((f,i)=>{ s[f[1]] += f[2] ? 6-r[i] : r[i]; });
+ for(const k in s) s[k]=s[k]/4;
+ return s;
 }
-
-const FACTORES = {
-  E:{n:"Extraversión", izq:"Reservado y tranquilo", der:"Sociable y enérgico",
-     t:["Tiendes a ser reservado y tranquilo: te sientes bien con poca gente y con tiempo a solas.","Combinas ratos de compañía con ratos a solas, sin decantarte claramente.","Tiendes a ser sociable y enérgico: hablar y estar con gente suele darte energía."]},
-  A:{n:"Amabilidad", izq:"Directo y competitivo", der:"Cooperador y empático",
-     t:["Tiendes a ser directo y a defender tu criterio; das prioridad a lo práctico sobre los sentimientos ajenos.","Combinas la cooperación con la franqueza, según la situación.","Tiendes a ser cooperador y empático: te interesan los demás y notas lo que sienten."]},
-  C:{n:"Responsabilidad", izq:"Espontáneo y flexible", der:"Organizado y disciplinado",
-     t:["Tiendes a ser espontáneo y flexible; los horarios y las normas rígidas te pesan.","Eres organizado en unas cosas y flexible en otras.","Tiendes a ser organizado y constante: te gusta el orden y terminar lo que empiezas."]},
-  N:{n:"Neuroticismo", izq:"Estable y tranquilo", der:"Sensible a los altibajos",
-     t:["Tiendes a mantener la calma y a recuperarte pronto de los disgustos.","Tienes días más tranquilos y días más revueltos, como la mayoría de la gente.","Tiendes a notar con más intensidad la preocupación, el enfado o los cambios de ánimo. Es un rasgo de temperamento, no un trastorno."]},
-  O:{n:"Apertura (imaginación e intelecto)", izq:"Práctico y convencional", der:"Curioso e imaginativo",
-     t:["Tiendes a preferir lo concreto y conocido sobre lo abstracto.","Combinas el gusto por lo práctico con cierta curiosidad por lo nuevo.","Tiendes a ser curioso e imaginativo: te atraen las ideas y las experiencias nuevas."]}
-};
-const ORDEN_FACTORES = ["E","A","C","N","O"];
-const nivel = m => m<=2.5 ? 0 : (m>=3.5 ? 2 : 1);
-
-function calcularCarac(resp){
-  // Puntuación estándar: se invierten los ítems inversos (6 - valor) y se hace la media de los 10 ítems de cada rasgo (1-5).
-  const suma={E:0,A:0,C:0,N:0,O:0};
-  CARAC.forEach((c,i)=>{ const v=+resp[i]; suma[c[1]] += c[2] ? 6-v : v; });
-  const m={}; ORDEN_FACTORES.forEach(f=>m[f]=suma[f]/10);
-  return m;
+/* Con 4 frases por rasgo, entre 2,5 y 3,5 (incluidos) no se decide el eje. */
+function tPerfil(m){
+ const eje = v => v>3.5 ? 1 : (v<2.5 ? -1 : 0);
+ const e=eje(m.E), c=eje(6-m.N);
+ const q=(x,y)=> x>0 ? (y>0?"chispa":"motor") : (y>0?"remanso":"faro");
+ if(e && c){ const k=q(e,c); return {tipo:"uno",claves:[k],titulo:T_NOMBRE[k],pincelada:T_PINCELADA[k]}; }
+ if(!e && !c) return {tipo:"ninguno",claves:[],titulo:"En el punto medio",pincelada:"Tus respuestas quedan en la zona intermedia, tanto en el trato con la gente como en los altibajos de ánimo. Ningún perfil destaca sobre los demás."};
+ const ks = e ? [q(e,1),q(e,-1)] : [q(1,c),q(-1,c)];
+ const claro = e ? (e>0 ? "tiendes a estar a gusto entre gente" : "tiendes a ser reservado") : (c>0 ? "tiendes a llevar el día con bastante calma" : "tiendes a notar bastante los disgustos y los cambios de ánimo");
+ const medio = e ? "en los altibajos de ánimo quedas en un punto intermedio" : "en el trato con la gente quedas en un punto intermedio";
+ return {tipo:"dos",claves:ks,titulo:"Entre "+T_NOMBRE[ks[0]]+" y "+T_NOMBRE[ks[1]],pincelada:"Según tus respuestas, "+claro+", y "+medio+"."};
 }
-const num1 = x => x.toFixed(1).replace(".",",");
-
-/* ---------- PREFERENCIAS DE ARRANQUE ---------- */
-const PREFS = [
-  {q:"Sea lo que sea que elijas hacer (deporte, salir con amigos, cualquier cosa), ¿cómo te organizas mejor?", o:[
-    {l:"Con día y hora fijos, una vez a la semana", t:"estructura"}, {l:"Sin horarios, cuando me apetezca", t:"libre"}]},
-  {q:"Esa actividad, ¿dónde la preferirías hacer?", o:[
-    {l:"Cerca de casa, a pie o en pocos minutos", t:"cerca"}, {l:"Donde sea, aunque tenga que coger el coche, si merece la pena", t:"lejos"}]}
-];
-const RASGOS = {estructura:"Mejor con horario fijo",libre:"Mejor suelto, sin horarios",cerca:"Cerca de casa",lejos:"Te desplazas si merece la pena"};
 
 const $ = id => document.getElementById(id);
-$("carac").innerHTML = CARAC.map((c,i)=>
-  '<fieldset class="par" data-campo="car'+i+'"><legend>'+c[0]+'</legend><div class="escala">'+
-  [1,2,3,4,5].map(v=>'<label class="op"><input type="radio" name="car'+i+'" value="'+v+'"><span>'+v+'</span></label>').join("")+
-  '</div><div class="esc-ext"><span>Nada de acuerdo</span><span>Total acuerdo</span></div></fieldset>').join("");
-$("pares").innerHTML = PREFS.map((p,i)=>
-  '<fieldset class="par" data-campo="par'+i+'"><legend>'+p.q+'</legend><div class="dos-op">'+
-  p.o.map((o,j)=>'<label class="op"><input type="radio" name="par'+i+'" value="'+j+'"><span>'+o.l+'</span></label>').join("")+
-  '</div></fieldset>').join("");
-$("puertas-ops").innerHTML = ORDEN_PUERTAS.map(k=>
-  '<label class="op"><input type="checkbox" name="puerta" value="'+k+'"><span><em style="font-style:normal;display:block"><b style="display:block;margin-bottom:.25em">'+PUERTAS[k].n+'</b>'+PUERTAS[k].web+'</em></span></label>').join("");
-document.querySelectorAll('input[name="puerta"]').forEach(cb=>cb.addEventListener("change",()=>{
-  const marc=[...document.querySelectorAll('input[name="puerta"]:checked')];
-  document.querySelectorAll('input[name="puerta"]').forEach(x=>{ x.disabled = marc.length>=2 && !x.checked; });
-  const c=document.querySelector('[data-campo="puertas"]'); if(c&&marc.length) c.classList.remove("invalid");
-}));
-
-/* ---------- RADAR ---------- */
-function radar(vals, destacar){
-  const cx=170, cy=160, R=105, n=AREAS.length;
-  const ang = i => -Math.PI/2 + i*2*Math.PI/n;
-  const pt = (i,v) => [cx+Math.cos(ang(i))*R*v/10, cy+Math.sin(ang(i))*R*v/10];
-  let s = '<svg viewBox="-30 0 400 330" aria-hidden="true">';
-  [2,4,6,8,10].forEach(r=>{
-    s += '<polygon points="'+AREAS.map((a,i)=>pt(i,r).join(",")).join(" ")+'" fill="none" stroke="#CFCFC9" stroke-width="'+(r===10?1.6:1)+'"/>';
-  });
-  AREAS.forEach((a,i)=>{
-    const [x,y]=pt(i,10), [lx,ly]=pt(i,12.6);
-    s += '<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="#CFCFC9"/>';
-    const anc = lx<cx-8?"end":(lx>cx+8?"start":"middle");
-    s += '<text x="'+lx+'" y="'+(ly+5)+'" text-anchor="'+anc+'" font-size="13" font-weight="600" fill="#111" font-family="Inter,system-ui,sans-serif">'+a.corto+'</text>';
-  });
-  s += '<polygon id="radar-poly" points="'+AREAS.map((a,i)=>pt(i,vals[a.id]).join(",")).join(" ")+'" fill="rgba(17,17,17,.12)" stroke="#111" stroke-width="3" stroke-linejoin="round"/>';
-  AREAS.forEach((a,i)=>{
-    const [x,y]=pt(i,vals[a.id]);
-    s += '<circle cx="'+x+'" cy="'+y+'" r="'+(destacar===a.id?7:4.5)+'" fill="'+"#111"+'"/>';
-  });
-  return s+'</svg>';
+const ESCALA = ["Nada","Poco","A medias","Bastante","Del todo"];
+let n = 0, resp = [], bloqueado = false;
+const vista = v => ["inicio","preguntas","resultado"].forEach(x => $(x).hidden = x !== v);
+function pintar(){
+  $("frase").textContent = T_FRASES[n][0];
+  $("cuantas").textContent = "Frase " + (n+1) + " de " + T_FRASES.length;
+  $("avance").style.width = (n / T_FRASES.length * 100) + "%";
+  $("atras").hidden = n === 0;
+  [...$("escala").children].forEach((b,i) => b.setAttribute("aria-pressed", resp[n] === i+1));
 }
-function marcadas(name){ const c=form.querySelector('input[name="'+name+'"]:checked'); return c?+c.value:null; }
-function valores(){ const v={}; AREAS.forEach(a=>v[a.id]=marcadas("area-"+a.id)); return v; }
-
-/* preguntas de las cinco áreas y de las ganas (sin barras: el mapa sale al final) */
-const opcionesHtml = (name, ops) => ops.map(o=>'<label class="op"><input type="radio" name="'+name+'" value="'+o[1]+'"><span>'+o[0]+'</span></label>').join("");
-$("areas").innerHTML = AREAS.map(a=>'<fieldset class="par" data-campo="area-'+a.id+'"><legend>'+a.q+'</legend><div class="cuatro-op">'+opcionesHtml("area-"+a.id,a.ops)+'</div></fieldset>').join("");
-$("ganas-ops").innerHTML = opcionesHtml("ganas", GANAS);
-
-/* ---------- PASOS ---------- */
-const TOTAL = 5; let paso = 1;
-const form = $("form"), re = $("resumen-error");
-function marcar(campo, ok){
-  const el = form.querySelector('[data-campo="'+campo+'"]');
-  if(el) el.classList.toggle("invalid", !ok);
-  return ok;
-}
-function esContactoValido(v){
-  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
-}
-function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-
-function validar(n){
-  const f = [];
-  if(n===1){
-    let faltan=0;
-    AREAS.forEach(a=>{ const ok=marcadas("area-"+a.id)!==null; marcar("area-"+a.id,ok); if(!ok) faltan++; });
-    if(faltan) f.push(["area-cuerpo", faltan===1?"1 pregunta sin elegir":faltan+" preguntas sin elegir"]);
-  }
-  if(n===2){
-    let faltan=0;
-    CARAC.forEach((c,i)=>{ const ok=!!form.querySelector('input[name="car'+i+'"]:checked'); marcar("car"+i,ok); if(!ok) faltan++; });
-    if(faltan) f.push(["car0", faltan===1?"1 frase sin marcar":faltan+" frases sin marcar"]);
-  }
-  if(n===3){
-    const np=form.querySelectorAll('input[name="puerta"]:checked').length;
-    if(!marcar("puertas",np>0)) f.push(["puertas","por dónde te apetece empezar"]);
-    let faltan=0;
-    PREFS.forEach((p,i)=>{ const ok=!!form.querySelector('input[name="par'+i+'"]:checked'); marcar("par"+i,ok); if(!ok) faltan++; });
-    if(faltan) f.push(["par0", faltan===1?"1 pregunta sin elegir":faltan+" preguntas sin elegir"]);
-  }
-  if(n===4){
-    if(!marcar("ahora",$("ahora").value.trim().length>0)) f.push(["ahora","la frase de qué te ha traído aquí"]);
-    if(!marcar("ganas",marcadas("ganas")!==null)) f.push(["ganas","tus ganas de cambiar"]);
-  }
-  if(n===5){
-    if(!marcar("nombre",$("nombre").value.trim().length>0)) f.push(["nombre","tu nombre"]);
-    if(!marcar("contacto",esContactoValido($("contacto").value))) f.push(["contacto","un correo válido"]);
-    if(!marcar("c1",$("c1").checked)) f.push(["c1","aceptar la política de privacidad"]);
-  }
-  if(f.length){
-    re.innerHTML = "Falta por completar: "+f.map(x=>'<a href="#'+x[0]+'" style="color:inherit">'+x[1]+'</a>').join(", ")+".";
-    re.classList.add("on"); re.focus();
-    return false;
-  }
-  re.classList.remove("on");
-  return true;
-}
-function irA(n, enfocar){
-  paso=n;
-  form.querySelectorAll(".paso").forEach(p=>p.hidden = (+p.dataset.paso!==n));
-  $("prog-txt").textContent = "Paso "+n+" de "+TOTAL;
-  $("prog-bar").style.width = (n/TOTAL*100)+"%";
-  $("atras").hidden = n===1;
-  $("siguiente").hidden = n===TOTAL;
-  $("enviar").hidden = n!==TOTAL;
-  if(enfocar){
-    const p = form.querySelector('.paso[data-paso="'+n+'"]');
-    $("marco").scrollIntoView({behavior: reducido()?"auto":"smooth", block:"start"});
-    p.focus({preventScroll:true});
-  }
-}
-const reducido = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-$("siguiente").addEventListener("click",()=>{ if(validar(paso)) irA(paso+1,true); });
-$("atras").addEventListener("click",()=>{ re.classList.remove("on"); irA(paso-1,true); });
-irA(1,false);
-
-["nombre","contacto","ahora"].forEach(id=>$(id).addEventListener("input",()=>form.querySelector('[data-campo="'+id+'"]').classList.remove("invalid")));
-["c1"].forEach(id=>$(id).addEventListener("change",()=>form.querySelector('[data-campo="'+id+'"]').classList.remove("invalid")));
-form.addEventListener("change",e=>{ if(e.target.name&&/^car/.test(e.target.name)){ const n=CARAC.filter((c,i)=>form.querySelector('input[name="car'+i+'"]:checked')).length; $("cont-car").textContent="Llevas "+n+" de "+CARAC.length; }
-  if(e.target.name&&/^(par|car|area-|ganas)/.test(e.target.name)){ const c=form.querySelector('[data-campo="'+e.target.name+'"]'); if(c)c.classList.remove("invalid"); } });
-
-/* ---------- ENVÍO Y RESULTADO ---------- */
-form.addEventListener("submit", async ev=>{
-  ev.preventDefault();
-  if(!validar(5)) return;
-  const carResp = CARAC.map((c,i)=>form.querySelector('input[name="car'+i+'"]:checked').value);
-  const car = calcularCarac(carResp); const cls = clasificar(car);
-  const prefResp = PREFS.map((p,i)=>+form.querySelector('input[name="par'+i+'"]:checked').value);
-  const puertas = [...form.querySelectorAll('input[name="puerta"]:checked')].map(x=>x.value);
-  const perfil = {car, puertas, rasgos: PREFS.map((p,i)=>p.o[prefResp[i]].t)};
-  const d = {
-    nombre:$("nombre").value.trim(), contacto:$("contacto").value.trim(), edad:$("edad").value,
-    puntuaciones:valores(), ahora:$("ahora").value.trim(), ganas:marcadas("ganas"),
-    car, cls, puertasIds:puertas, rasgosIds:perfil.rasgos, puertas:puertas.map(k=>PUERTAS[k].n), rasgos:perfil.rasgos.map(t=>RASGOS[t])
-  };
-  const estado = await enviar(d);
-  mostrar(d, perfil, estado);
+ESCALA.forEach((t,i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t;
+  b.onclick = e => { if (bloqueado || e.detail > 1) return; resp[n] = i+1; pintar(); bloqueado = true;
+    setTimeout(() => { bloqueado = false; if (n < T_FRASES.length-1) { n++; pintar(); $("frase").focus({preventScroll:true}); } else terminar(); }, 180); };
+  $("escala").appendChild(b); });
+function terminar(){ const p = tPerfil(tPuntuar(resp)); $("r-titulo").textContent = p.titulo; $("r-texto").textContent = p.pincelada; vista("resultado"); $("r-titulo").focus(); window.goatcounter?.count?.({path:"test-terminado",event:true}); }
+const arrancar = () => { n = 0; resp = []; $("r-msg").hidden = true; $("r-btn").disabled = false; vista("preguntas"); pintar(); $("frase").focus(); };
+$("empezar").onclick = arrancar; $("repetir").onclick = arrancar;
+$("atras").onclick = () => { if (!bloqueado && n > 0) { n--; pintar(); } };
+function aviso(texto, ok){ const m = $("r-msg"); m.textContent = texto; m.className = "msg " + (ok ? "ok" : "err"); m.hidden = false; }
+$("f-res").addEventListener("submit", async e => {
+  e.preventDefault();
+  if (!CONFIG.API) return aviso("El envío todavía no está activo. Vuelve pronto.");
+  if (!$("r-ok").checked) return aviso("Marca la casilla para que podamos enviarte el resultado.");
+  $("r-btn").disabled = true;
+  try {
+    const r = await fetch(CONFIG.API + "/api/resultado", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({nombre:$("r-nombre").value, email:$("r-email").value, consentimiento:true, web:$("r-web").value, respuestas:resp})});
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) return aviso("Enviado. Mira tu correo y, si no lo ves, la carpeta de correo no deseado.", true);
+    aviso(j.error || "No se ha podido enviar. Prueba dentro de un rato.");
+  } catch { aviso("No hay conexión. Prueba otra vez."); }
+  $("r-btn").disabled = false;
 });
-
-const RIESGO = /suicid|quitarme la vida|quitarme de en medio|matarme|morirme|no quiero vivir|no quiero seguir|hacerme daño|acabar con todo|desaparecer/i;
-function ficha(d){
-  const v=d.puntuaciones;
-  const orden=AREAS.slice().sort((x,y)=>v[x.id]-v[y.id]);
-  const baja=AREAS.filter(a=>v[a.id]===v[orden[0].id]).map(a=>a.n+" ("+v[a.id]+"/10)").join(", ");
-  const nivelTxt=["bajo","medio","alto"];
-  const alertas=[];
-  if(RIESGO.test(d.ahora)) alertas.push("El texto libre menciona posible riesgo: léelo antes de contestar y ten a mano 024 y 112.");
-  if(AREAS.every(a=>v[a.id]<=4)) alertas.push("Las cinco áreas están en 4 o menos.");
-  if(d.ganas<=3) alertas.push("Ganas de cambiar muy bajas ("+d.ganas+"/10).");
-  const l=[
-    "FICHA · CUESTIONARIO REINICIARSE A LOS 50","",
-    "Nombre: "+d.nombre+"   Edad: "+(d.edad||"no indica"),
-    "Contacto: "+d.contacto,"",
-    "PARA LA CHARLA",
-    "· Lo que más le pesa: "+baja,
-    "· Ganas de cambiar: "+d.ganas+"/10",
-    "· Qué le ha traído: «"+d.ahora+"»"
-  ];
-  if(alertas.length){ l.push("","⚠ AVISOS"); alertas.forEach(x=>l.push("· "+x)); }
-  l.push("","MAPA HOY (0-10)", AREAS.map(a=>a.n+" "+v[a.id]).join(" · "),
-    "","PERFIL · "+nombrePerfil(d.cls),"","CÓMO ES · IPIP-50 (media de 1 a 5)");
-  ORDEN_FACTORES.forEach(f=>l.push("· "+FACTORES[f].n+": "+num1(d.car[f])+" ("+nivelTxt[nivel(d.car[f])]+")"));
-  l.push("","CÓMO EMPEZAR","· Puertas elegidas: "+d.puertas.join(" + "),"· Preferencias: "+d.rasgos.join(" · "),
-    "","Consentimiento: sí (política de privacidad).");
-  return l.join("\n");
-}
-const cuerpoCorreo = d => ficha(d);
-function nombrePerfil(c){ const p=PERFILES[c.principal]; let t=p.n+" ("+p.cl+")"; if(c.secundario){ const q=PERFILES[c.secundario]; t+=" con tendencia a "+q.n+" ("+q.cl+")"; } return t; }
-async function enviarResultado(d){
-  if(!CONFIG.WORKER_URL) return false;
-  try{
-    const r = await fetch(CONFIG.WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({nombre:d.nombre, email:d.contacto, car:d.car, areas:d.puntuaciones, ganas:d.ganas, puertas:d.puertasIds, rasgos:d.rasgosIds})});
-    return r.ok;
-  }catch(e){ return false; }
-}
-async function enviar(d){
-  if(CONFIG.FORM_ENDPOINT){
-    try{
-      const cuerpo={nombre:d.nombre, contacto:d.contacto, ficha:ficha(d), _subject:"Cuestionario · "+d.nombre};
-      if(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.contacto)) cuerpo.email=d.contacto;
-      const r = await fetch(CONFIG.FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(cuerpo)});
-      if(!r.ok) return "error";
-      return (await enviarResultado(d)) ? "ok" : "sin-correo";
-    }catch(e){return "error";}
-  }
-  return "mailto";
-}
-
-function mostrar(d, perfil, estado){
-  const v = d.puntuaciones;
-  const min = Math.min(...AREAS.map(a=>v[a.id]));
-  const bajas = AREAS.filter(a=>v[a.id]===min);
-  const principal = bajas[0];
-  let frase;
-  if(min>=7) frase = "Con lo que has puntuado, ahora mismo no veo nada que te pese de forma clara. Si aun así has llegado hasta aquí, algo te ronda y me interesa saber qué.";
-  else if(bajas.length>=3 && min>=5) frase = "Has puntuado todo parecido, sin que una parte destaque. Suele ser señal de un cansancio general más que de un problema concreto, y es lo que mejor se ordena hablando.";
-  else if(bajas.length>=3) frase = "Varias partes de tu vida están a la vez en un punto bajo. Pasa mucho, y lo que importa es por dónde empezar, no arreglarlo todo.";
-  else frase = "Lo que más te pesa ahora es "+TEXTO_AREA[principal.id];
-  let extra="";
-  if(d.ganas<=3) extra += "<p>Has puesto pocas ganas de cambiar. Es una respuesta honesta y no pasa nada: podemos empezar por algo que no exija ganas, solo diez minutos.</p>";
-  else if(d.ganas>=8) extra += "<p>Tienes muchas ganas de cambiar. Eso ya es medio camino.</p>";
-  if(RIESGO.test(d.ahora)) extra += "<p><strong>Lo que has escrito me importa.</strong> Si piensas en hacerte daño, llama ahora al <strong>024</strong> (24 horas, gratuito) o al <strong>112</strong>. Te escribiré igualmente, pero no esperes a mi respuesta.</p>";
-
-  const nombrePerfil = perfil.puertas.map(k=>PUERTAS[k].n).join(" + ");
-  const pasos = perfil.puertas.length>1 ? [PUERTAS[perfil.puertas[0]].rumbos[0], PUERTAS[perfil.puertas[1]].rumbos[0]] : PUERTAS[perfil.puertas[0]].rumbos.slice(0,2);
-  const rasgosHtml = perfil.rasgos.length ? '<ul class="rasgos">'+perfil.rasgos.map(t=>'<li>'+RASGOS[t]+'</li>').join("")+'</ul>' : "";
-  const max = Math.max(...AREAS.map(a=>v[a.id]));
-  const fuerte = AREAS.filter(a=>v[a.id]===max)[0];
-  const puntoFuerte = max>=6 ? '<p class="nota-area"><strong>Lo que ya te sostiene:</strong> '+fuerte.n.toLowerCase()+'. Ahí tienes base sobre la que construir.</p>' : "";
-  const car = perfil.car;
-  const marcados = ORDEN_FACTORES.slice().sort((a,b)=>Math.abs(car[b]-3)-Math.abs(car[a]-3)).slice(0,3);
-  const espectros = ORDEN_FACTORES.filter(f=>marcados.includes(f)).map(f=>{ const F=FACTORES[f], pos=(car[f]-1)/4*100;
-    return '<div class="esp"><p class="esp-t">'+F.n+' · '+num1(car[f])+' de 5</p><div class="esp-barra" aria-hidden="true"><i style="left:'+pos.toFixed(0)+'%"></i></div>'+
-      '<div class="esp-ext"><span>'+F.izq+'</span><span>'+F.der+'</span></div><p class="esp-txt">'+F.t[nivel(car[f])]+'</p></div>'; }).join("");
-  const cls = d.cls, pp = PERFILES[cls.principal], ps = cls.secundario ? PERFILES[cls.secundario] : null;
-  const cabPerfil = '<p class="perfil-nombre"><span class="perfil-punto" style="background:'+pp.color+'"></span>'+pp.n+' <span class="perfil-col">('+pp.cl+')</span></p>'+
-      (ps ? '<p class="perfil-tend">con tendencia a <strong>'+ps.n+'</strong> ('+ps.cl+')</p>' : '')+
-      '<p>'+pp.frase+'</p>'+
-      '<p class="perfil-aviso">Son tendencias, no etiquetas: todas valen para ponerse en marcha.</p>';
-  const colDer = '<h3>Cómo eres</h3>'+espectros;
-  let envio="";
-  if(estado==="ok") envio='<p><strong>Te acabo de enviar tu resultado completo a tu correo.</strong> Trae el detalle de tu perfil y un enlace por si te apetece reservar día y hora para una charla inicial. Si no lo ves en unos minutos, mira en spam o promociones.</p>';
-  else if(estado==="sin-correo") envio='<p><strong>Ya me ha llegado tu cuestionario.</strong> Ahora no he podido enviarte el correo automático, así que te mando yo el detalle completo de tu resultado a tu correo en un máximo de 48 horas hábiles, con un enlace por si te apetece reservar una charla inicial.</p>';
-  else if(estado==="error") envio='<p><strong>No he podido enviar tu cuestionario.</strong> Prueba de nuevo dentro de un rato o escríbeme a <a href="mailto:'+CONFIG.CORREO_DESTINO+'">'+CONFIG.CORREO_DESTINO+'</a>.</p>';
-  else{
-    const href="mailto:"+CONFIG.CORREO_DESTINO+"?subject="+encodeURIComponent("Cuestionario Reiniciarse a los 50 — "+d.nombre)+"&body="+encodeURIComponent(cuerpoCorreo(d));
-    envio='<p><strong>Falta un último paso.</strong> Pulsa el botón para enviarme tus respuestas desde tu correo. Te contesto en un máximo de 48 horas hábiles.</p><p><a class="btn" href="'+href+'">Enviarme mis respuestas</a></p>';
-  }
-  const invita = (estado==='ok'||estado==='sin-correo') ? '' : '<p><strong>Lo mejor es que hablemos.</strong> Una videollamada de 30 minutos, gratuita, sin compromiso y sin grabar, para conocernos y ver si puedo ayudarte.</p>';
-
-  $("resultado").innerHTML =
-   '<div class="res">'+
-    '<div class="res-cab" style="border-top:12px solid '+pp.color+'"><h2>Gracias, '+esc(d.nombre)+'.</h2><p>Esto es lo que se ve con lo que has contestado.</p>'+
-      cabPerfil+'</div>'+
-    '<div class="res-cuerpo">'+
-      '<div><h3>Tu mapa hoy</h3><div class="radar-caja" role="img" aria-label="Tu mapa de cinco áreas">'+radar(v, principal.id)+'</div>'+puntoFuerte+'<p class="nota-area">'+frase+'</p>'+extra+'</div>'+
-      '<div>'+colDer+'</div>'+
-    '</div>'+
-    '<div class="res-pie">'+envio+invita+
-      '<p class="nota">Esto no es un test clínico ni un diagnóstico. Las cincuenta frases de «Cómo eres» son los marcadores Big Five del IPIP (Goldberg), de uso público, en su traducción española publicada. Los cuatro perfiles (Comunicador, Director, Sostenedor y Pensador) son los cuatro temperamentos clásicos con nombre y color propios, ordenados según extraversión y estabilidad emocional. No hay baremo oficial: el corte es el centro de la escala, y quien queda cerca del centro lo ves como «tendencia». El mapa de las cinco áreas es mío y no forma parte del test. Sirve para conocerte un poco mejor. En la charla lo repasamos juntos.</p>'+
-      '<p class="aviso-crisis" style="margin-bottom:0">Si en algún momento piensas en hacerte daño, llama al <strong>024</strong> (24 horas, gratuito) o al <strong>112</strong>.</p></div>'+
-   '</div>';
-  $("marco").style.display="none";
-  const r=$("resultado"); r.classList.add("on");
-  r.scrollIntoView({behavior:reducido()?"auto":"smooth",block:"start"});
-  r.focus({preventScroll:true});
-}
-
-document.querySelectorAll("[data-correo]").forEach(a=>{a.textContent=CONFIG.CORREO_DESTINO;a.href="mailto:"+CONFIG.CORREO_DESTINO;});
-if(CONFIG.TEST_ABIERTO){const c=document.getElementById("cerrado");if(c)c.remove();}else{document.body.style.overflow="hidden";}
-document.querySelectorAll("#precio").forEach(e=>e.textContent=CONFIG.PRECIO);
-
-/* cabecera sólida al bajar + aparición al hacer scroll */
-const cab=$("cab");
-const alScroll=()=>cab.classList.toggle("solid",scrollY>40);
-addEventListener("scroll",alScroll,{passive:true}); alScroll();
-if("IntersectionObserver" in window){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
-  document.querySelectorAll(".rev").forEach(el=>io.observe(el));
-}else{document.querySelectorAll(".rev").forEach(el=>el.classList.add("in"));}
 </script>
 <script data-goatcounter="https://reiniciarse50.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</body></html>
+</body>
+</html>
