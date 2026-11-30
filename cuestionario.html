@@ -12,7 +12,7 @@
 @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(inter-latin-700-normal.woff2) format("woff2")}
-:root{--medianoche:#111;--indigo:#111;--amanecer:#111;--sol:#111;--cielo:#F4F4F1;--tinta:#111;--gris:#57575A;--linea:#DCDCD6;--error:#B3261E;
+:root{--medianoche:#111;--indigo:#111;--amanecer:#111;--sol:#111;--cielo:#F4F4F1;--tinta:#111;--gris:#57575A;--linea:#DCDCD6;--error:#111;
 --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -30,7 +30,7 @@ p{margin:0 0 1em}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(100% - 32px,780px)}
 .top a{color:#fff;font:800 1.1rem var(--display);text-decoration:none}
 .top small{color:#C7C7C2;font-size:.9rem}
-.ayuda{background:#FFF3D6;border-bottom:3px solid var(--amanecer);padding:10px 0;font-size:.98rem}
+.ayuda{background:#F4F4F1;border-bottom:3px solid var(--amanecer);padding:10px 0;font-size:.98rem}
 .ayuda .wrap{text-align:center}
 .hero{background:var(--medianoche);color:#fff;padding:clamp(36px,7vw,70px) 0 clamp(34px,6vw,56px)}
 .hero .lead{font-size:1.2rem;color:#333;max-width:34em}
@@ -57,8 +57,8 @@ textarea{min-height:140px;resize:vertical}
 .chk{display:flex;gap:12px;align-items:flex-start;font-size:.98rem;font-weight:400}
 .chk input{width:24px;height:24px;margin-top:3px;flex:none}
 .msg{padding:14px 16px;border-radius:12px;margin:0}
-.msg.ok{background:#E7F6EC;border-left:6px solid #2E7D4F}
-.msg.err{background:#FDECEA;border-left:6px solid var(--error);color:#7A1812}
+.msg.ok{background:#F4F4F1;border-left:6px solid #111}
+.msg.err{background:#fff;border:2px solid #111;font-weight:600}
 .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .tarjeta{border:2px solid var(--linea);border-radius:18px;padding:20px 22px;margin:0 0 16px;background:#fff}
 .tarjeta.rafa{border-color:var(--amanecer);background:#F4F4F1}
