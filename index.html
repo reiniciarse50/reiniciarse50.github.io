@@ -502,7 +502,25 @@ footer strong{color:#fff}
 .com-sec h3{margin:1.4em 0 .3em}
 .com-sec p{font-size:1.08rem;line-height:1.6}
 .com-sec .acciones{display:flex;flex-wrap:wrap}
-#como,#quien,#faq,#contacto{scroll-margin-top:70px}
+#test,#quien,#faq,#contacto{scroll-margin-top:70px}
+.test-sec{background:#fff}
+.test-sec .test-inv{margin-top:0}
+.test-inv h2{margin-top:0}
+.titulo-contacto{text-align:center}
+.contacto-sec .ruta{margin-top:2.4rem}
+@media(max-width:979px){
+  header.top .wrap{flex-wrap:wrap;row-gap:4px;padding:10px 0 6px}
+  header.top .menu{display:flex;order:3;width:100%;justify-content:space-between;gap:6px;margin:0}
+  header.top .menu a{color:#111;text-decoration:none;font-weight:600;font-size:.88rem;white-space:nowrap;padding:8px 0}
+  #comunidad,#test,#quien,#faq,#contacto{scroll-margin-top:110px}
+  .hero h1{margin-top:28px!important}
+}
+@media(max-width:369px){
+  header.top .wrap .marca{font-size:.85rem}
+  header.top .wrap .btn-com{padding:.55em .7em;font-size:.84rem}
+  header.top .menu a{font-size:.76rem}
+}
+@media(min-width:980px){#faq{scroll-margin-top:84px}}
 header.top .btn-com{margin-left:auto;background:#111;color:#fff;font-size:1.08rem;font-weight:700;padding:.75em 1.6em}
 header.top .btn-com:hover{background:#333}
 @media(max-width:419px){header.top .marca small{display:none}header.top .marca{font-size:.95rem}header.top .btn-com{padding:.65em 1em;font-size:.95rem}}
@@ -515,8 +533,8 @@ header.top .btn-com:hover{background:#333}
 <header class="top" id="cab">
   <div class="wrap">
     <a class="marca" href="#">Reiniciarse a los 50<small>con Rafael Ahumada</small></a>
-    <nav class="menu" aria-label="Principal"><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#como">Hablar conmigo</a><a href="#contacto">Contacto</a></nav>
-    <a class="btn btn-com" href="#comunidad" data-goatcounter-click="menu-comunidad">Comunidad</a>
+    <nav class="menu" aria-label="Principal"><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a><a href="#contacto">Contáctame</a></nav>
+    <a class="btn btn-com" href="#comunidad" data-goatcounter-click="menu-comunidad">Aquí hablamos</a>
   </div>
 </header>
 
@@ -559,11 +577,12 @@ header.top .btn-com:hover{background:#333}
     <div class="hero-cols">
       <figure class="hero-img"><img src="camino.jpg" alt="Un hombre camina por una carretera vacía; al fondo, un sofá" width="1376" height="768"></figure>
       <div class="hero-txt">
-        <h2>Comunidad Reiniciarse a&nbsp;los&nbsp;50</h2>
+        <h2>Aquí hablamos</h2>
+        <p><strong>Un espacio privado para hombres de 50 en adelante. Cuenta lo tuyo, comenta o, si prefieres, solo lee.</strong></p>
         <p>Pasados los 50, a muchos nos cambia el paisaje: una separación, unos hijos que ya hacen su vida fuera de casa, un trabajo que se acaba o, sin más, los años que van cayendo. Y un día te ves descolocado, sin saber hacia dónde tirar.</p>
-        <p>Estamos preparando un sitio para nosotros: un espacio privado, entre hombres de esta edad, para charlar con calma de lo que nos está pasando.</p>
+        <p>Estamos preparando este sitio para charlar con calma de lo que nos está pasando.</p>
         <h3>Muy pronto</h3>
-        <details class="acciones"><summary class="btn btn-com" data-goatcounter-click="boton-comunidad">Comunidad</summary><p>Todavía no se puede pedir la entrada. Cuando esté lista, se avisará aquí y en las redes.</p></details>
+        <details class="acciones"><summary class="btn btn-com" data-goatcounter-click="boton-comunidad">Aquí hablamos</summary><p>Todavía no se puede pedir la entrada. Cuando esté lista, se avisará aquí y en las redes.</p></details>
       </div>
     </div>
   </div>
@@ -620,28 +639,24 @@ header.top .btn-com:hover{background:#333}
 </section>
 
 
-<section class="ruta-sec" id="como">
+<section class="test-sec" id="test">
   <div class="wrap">
-    <h2 class="rev">Si prefieres hablarlo aparte</h2>
-    <div class="aviso-fase" style="max-width:760px;margin:1.4rem auto 2rem;padding:1.2rem 1.5rem;border:1px solid #C9C9C2;border-radius:14px;background:#F4F4F1;color:#111;text-align:center;line-height:1.55">
-      <p style="margin:0 0 .4em;font-weight:800;font-size:1.2rem">Estoy en fase de conversaciones iniciales</p>
-      <p style="margin:0 0 .6em">Quiero poner en marcha una asesoría para echar una mano a hombres que están en circunstancias como las que yo he vivido.</p>
-      <p style="margin:0">Si prefieres contármelo a mí, es así de sencillo: sin formularios y sin compromiso.</p>
-    </div>
-    <ol class="ruta">
-      <li class="rev" style="--i:1"><h3>Me escribes</h3><p>A hola@reiniciarse50.com o por Messenger en Facebook. Con dos líneas basta.</p></li>
-      <li class="rev" style="--i:2"><h3>Te contesto</h3><p>Yo mismo, en un máximo de 48 horas hábiles.</p></li>
-      <li class="rev" style="--i:3"><h3>Si quedamos, hablamos</h3><p>Una videollamada por Zoom de 15 minutos como máximo. No se graba.</p></li>
-    </ol>
-    <div class="test-inv rev"><h3>¿Quieres empezar por un test corto?</h3><p>20 frases, unos 3 minutos. Ves unas pinceladas al momento y, si quieres, recibes el resultado completo en tu correo.</p><a class="btn borde" href="cuestionario.html" data-goatcounter-click="boton-test">Hacer el test</a></div>
-    </div>
+    <div class="test-inv rev"><h2>Averigua cómo eres</h2><p>Responde a 20 frases, unos 3 minutos. Es gratis: ves al momento unas pinceladas de tu perfil y, si quieres, recibes el resultado completo en tu correo. Es orientativo.</p><a class="btn borde" href="cuestionario.html" data-goatcounter-click="boton-test">Hacer el test gratis</a></div>
+  </div>
 </section>
 
 <section class="contacto-sec" id="contacto">
+  <div class="wrap">
+    <h2 class="rev titulo-contacto">Contáctame</h2>
+    <div class="aviso-fase" style="max-width:760px;margin:1.4rem auto 2rem;padding:1.2rem 1.5rem;border:1px solid #C9C9C2;border-radius:14px;background:#F4F4F1;color:#111;text-align:center;line-height:1.55">
+      <p style="margin:0 0 .4em;font-weight:800;font-size:1.2rem">Estoy en fase de conversaciones iniciales</p>
+      <p style="margin:0 0 .6em">Quiero poner en marcha una asesoría para echar una mano a hombres que están en circunstancias como las que yo he vivido.</p>
+      <p style="margin:0">Si quieres contármelo a mí, es así de sencillo: sin formularios y sin compromiso.</p>
+    </div>
+  </div>
   <div class="wrap contacto-caja">
     <div class="rev">
-      <h2>¿Me lo cuentas?</h2>
-      <p class="lead">Escríbeme un correo contándome en dos líneas cómo estás. Te contesto yo, en un máximo de 48 horas hábiles.</p>
+      <p class="lead">¿Me lo cuentas? Escríbeme en dos líneas cómo estás.</p>
       <p class="correo-gr"><a href="#" data-correo>hola@reiniciarse50.com</a></p>
       <p>¿Te va mejor Facebook? <a href="https://m.me/reiniciarse50" data-goatcounter-click="boton-messenger" target="_blank" rel="noopener">Escríbeme por Messenger</a> o <a href="https://www.facebook.com/reiniciarse50" data-goatcounter-click="enlace-facebook" target="_blank" rel="noopener">pásate por la página</a> y deja tu comentario.</p>
     </div>
@@ -650,6 +665,13 @@ header.top .btn-com:hover{background:#333}
       <p>Vale con algo como «He visto tu web y me veo en una situación parecida».</p>
       <a class="btn" href="mailto:hola@reiniciarse50.com" data-goatcounter-click="boton-escribeme">Escríbeme</a>
     </div>
+  </div>
+  <div class="wrap">
+    <ol class="ruta">
+      <li class="rev" style="--i:1"><h3>Me escribes</h3><p>Por correo o por Messenger, como te vaya mejor.</p></li>
+      <li class="rev" style="--i:2"><h3>Te contesto</h3><p>Yo mismo, en un máximo de 48 horas hábiles.</p></li>
+      <li class="rev" style="--i:3"><h3>Si quedamos, hablamos</h3><p>Una videollamada por Zoom de 15 minutos como máximo. No se graba.</p></li>
+    </ol>
   </div>
 </section>
 
