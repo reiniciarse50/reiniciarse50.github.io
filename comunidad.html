@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aquí hablamos · Reiniciarse a los 50</title>
+<meta name="description" content="Un sitio privado, con apodo, para que hombres de 50 en adelante hablen entre ellos de lo que no cuentan en ningún otro lado.">
+<link rel="canonical" href="https://reiniciarse50.com/comunidad.html">
+<style>
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url(bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(inter-latin-700-normal.woff2) format("woff2")}
+:root{--medianoche:#111;--indigo:#111;--amanecer:#111;--sol:#111;--cielo:#F4F4F1;--tinta:#111;--gris:#57575A;--linea:#DCDCD6;--error:#111;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:18px/1.6 var(--sans)}
+a{color:var(--indigo)}
+:focus-visible{outline:3px solid var(--amanecer);outline-offset:3px}
+.wrap{width:min(100% - 32px,780px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);margin:0 0 .5em;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,6.4vw,3.4rem);font-weight:800;color:#fff}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800}
+h3{font-size:1.2rem;font-weight:800}
+p{margin:0 0 1em}
+.top{background:var(--medianoche);padding:14px 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(100% - 32px,780px)}
+.top a{color:#fff;font:800 1.1rem var(--display);text-decoration:none}
+.top small{color:#C7C7C2;font-size:.9rem}
+.ayuda{background:#F4F4F1;border-bottom:3px solid var(--amanecer);padding:10px 0;font-size:.98rem}
+.ayuda .wrap{text-align:center}
+.hero{background:var(--medianoche);color:#fff;padding:clamp(36px,7vw,70px) 0 clamp(34px,6vw,56px)}
+.hero .lead{font-size:1.2rem;color:#333;max-width:34em}
+section{padding:clamp(34px,6vw,60px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--amanecer);color:var(--medianoche);font:700 1.05rem/1 var(--sans);padding:1.05em 1.7em;border:0;border-radius:999px;cursor:pointer;text-decoration:none;min-height:52px}
+.btn:hover{background:#333}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.borde{background:transparent;color:var(--indigo);box-shadow:inset 0 0 0 2px var(--indigo)}
+.btn.chico{min-height:42px;padding:.7em 1.2em;font-size:.95rem}
+.pasos{display:grid;gap:12px;margin:1.4em 0 0;padding:0;list-style:none;counter-reset:p}
+@media(min-width:700px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.pasos li{counter-increment:p;background:var(--cielo);border-radius:18px;padding:20px 20px 18px}
+.pasos li::before{content:counter(p);display:block;font:800 2rem/1 var(--display);color:var(--amanecer);margin-bottom:.2em}
+.pasos li p{margin:0;font-size:1rem;line-height:1.5}
+.normas{background:var(--cielo);border-radius:20px;padding:22px 26px}
+.normas ol{margin:.4em 0 0;padding-left:1.3em}
+.normas li{margin-bottom:.5em}
+form{display:grid;gap:14px;margin-top:1.2em}
+label{font-weight:700;display:block;margin-bottom:4px}
+input[type=email],input[type=text],textarea{width:100%;font:inherit;padding:14px 16px;border:2px solid var(--linea);border-radius:12px;background:#fff;color:var(--tinta)}
+input:focus,textarea:focus{border-color:var(--indigo);outline:none}
+textarea{min-height:140px;resize:vertical}
+.ayudita{font-size:.92rem;color:var(--gris);margin:4px 0 0}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:.98rem;font-weight:400}
+.chk input{width:24px;height:24px;margin-top:3px;flex:none}
+.msg{padding:14px 16px;border-radius:12px;margin:0}
+.msg.ok{background:#F4F4F1;border-left:6px solid #111}
+.msg.err{background:#fff;border:2px solid #111;font-weight:600}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tarjeta{border:2px solid var(--linea);border-radius:18px;padding:20px 22px;margin:0 0 16px;background:#fff}
+.tarjeta.rafa{border-color:var(--amanecer);background:#F4F4F1}
+.tarjeta .quien{font-weight:700;margin:0 0 .3em}
+.tarjeta .cuando{font-weight:400;color:var(--gris);font-size:.9rem;margin-left:.5em}
+.tarjeta .texto{white-space:pre-wrap;margin:0 0 .8em;overflow-wrap:anywhere}
+.resp{margin:.8em 0 0 .6em;padding:12px 0 0 16px;border-left:4px solid var(--linea)}
+.resp .texto{margin:0 0 .4em}
+.nuevo{background:var(--cielo);border-radius:20px;padding:22px 24px;margin:0 0 26px}
+.video{margin:0 0 26px}
+.video video{display:block;width:100%;max-width:440px;height:auto;border-radius:14px;background:#111;margin:0 auto}
+footer{background:#111;color:#C7C7C2;padding:24px 0;font-size:.95rem}
+footer a{color:var(--sol)}
+.cuenta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6em}
+.sr{position:absolute;left:-9999px}
+/* blanco y negro, como la portada */
+.btn{color:#fff;border-radius:6px}
+.btn.borde{color:#111}
+.hero{background:#fff;color:#111;border-bottom:1px solid var(--linea);text-align:center}
+h1{color:#111}
+.hero h1{margin:0}
+.hero .lead{margin:.8em auto 0}
+.normas{border-radius:8px}
+footer a{color:#fff}
+.panel{border:2px solid #111;border-radius:8px;padding:20px 22px;margin-bottom:28px}
+.panel .fila{border-top:1px solid var(--linea);padding:12px 0}
+.panel .fila p{margin:0;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="index.html">← Reiniciarse a los 50</a><small id="quien-soy" hidden></small></div></div>
+
+<main>
+<!-- ============ VISTA PÚBLICA ============ -->
+<div id="vista-publica">
+  <div class="hero"><div class="wrap">
+    <h1>Aquí hablamos</h1>
+  </div></div>
+
+  <section><div class="wrap">
+    <h2>Cómo se entra</h2>
+    <p>Escribe tu correo, elige un apodo y pulsa «Pedir entrar». Se revisa cada solicitud y, si se aprueba, te llega al correo un enlace para acceder. No hay contraseñas.</p>
+    <form id="f-alta" novalidate>
+      <div><label for="a-email">Tu correo</label><input id="a-email" type="email" autocomplete="email" inputmode="email" required><p class="ayudita">Los demás miembros no lo ven. La organización lo usa para darte acceso.</p></div>
+      <div><label for="a-apodo">Un apodo</label><input id="a-apodo" type="text" autocomplete="off" maxlength="20" required><p class="ayudita">De 3 a 20 letras o números, sin espacios. No pongas tu nombre real.</p></div>
+      <div class="trampa" aria-hidden="true"><label for="a-web">No rellenes esto</label><input id="a-web" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="chk" for="a-ok"><input id="a-ok" type="checkbox" required><span>Soy mayor de edad. He leído <a href="#normas">las normas</a> y la <a href="privacidad.html#comunidad" target="_blank" rel="noopener">política de privacidad</a> y doy mi consentimiento para el tratamiento de mis datos que allí se explica. Entiendo que lo que escriba se revisa antes de publicarse y que los demás miembros lo verán con mi apodo.</span></label>
+      <label class="chk" for="a-ok2"><input id="a-ok2" type="checkbox" required><span>Si cuento algo delicado sobre mí, por ejemplo de salud, doy mi consentimiento expreso para que lo traten la organización y, una vez publicado, lo lean los demás miembros. Para facilitar la revisión, un filtro automático señala los mensajes que parezcan indicar un riesgo.</span></label>
+      <div class="cf-turnstile" id="turnstile" data-sitekey="" hidden></div>
+      <p id="a-msg" class="msg" role="status" hidden></p>
+      <div><button class="btn" type="submit" id="a-btn">Pedir entrar</button></div>
+    </form>
+    <h2 style="margin-top:1.8em;font-size:1.4rem">¿Ya tienes acceso?</h2>
+    <form id="f-entrar" novalidate>
+      <div><label for="e-email">Tu correo</label><input id="e-email" type="email" autocomplete="email" inputmode="email" required></div>
+      <p id="e-msg" class="msg" role="status" hidden></p>
+      <div><button class="btn borde" type="submit" id="e-btn">Enviarme el enlace</button></div>
+    </form>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <div class="normas" id="normas">
+      <h2 style="font-size:1.5rem">Las normas (cortas)</h2>
+      <ol>
+        <li>Lo que se cuenta aquí no se saca fuera.</li>
+        <li>Nada de nombres reales, ni el tuyo ni el de nadie.</li>
+        <li>Nadie juzga a nadie.</li>
+        <li>Aquí se cuentan vivencias. Consejos, solo si alguien los pide.</li>
+        <li>No se vende ni se anuncia nada.</li>
+        <li>Esto no es terapia ni un servicio de urgencias.</li>
+      </ol>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ VISTA PRIVADA ============ -->
+<div id="vista-privada" hidden>
+  <div class="hero"><div class="wrap">
+    <h1>Aquí estamos</h1>
+    <p class="lead">Lo que se cuenta aquí no se saca fuera: es la norma. Escribe lo que quieras o simplemente lee. No hace falta decir nada.</p>
+  </div></div>
+  <section><div class="wrap">
+    <div class="video" id="caja-video" hidden>
+      <h2 style="font-size:1.4rem">Mi historia, para empezar</h2>
+      <video id="video" controls playsinline preload="none" aria-label="Testimonio de Rafa"></video>
+    </div>
+
+    <div id="panel" class="panel" hidden>
+      <h2 style="font-size:1.4rem">Panel de organización</h2>
+      <p class="ayudita">Solo lo ves tú.</p>
+      <p id="p-msg" class="msg" role="status" hidden></p>
+      <h3>Mensajes pendientes</h3><div id="p-pend"></div>
+      <h3>Personas</h3><div id="p-gente"></div>
+    </div>
+
+    <div class="nuevo">
+      <h2 style="font-size:1.4rem">Cuéntalo si te apetece</h2>
+      <form id="f-nuevo" novalidate>
+        <div><label for="n-texto" class="sr">Tu mensaje</label><textarea id="n-texto" maxlength="2000" placeholder="Por ejemplo: «A mí me dejó mi mujer y…»"></textarea><p class="ayudita">Sin nombres reales. Se revisa antes de publicarlo.</p></div>
+        <p id="n-msg" class="msg" role="status" hidden></p>
+        <div><button class="btn" type="submit" id="n-btn">Enviar</button></div>
+      </form>
+    </div>
+
+    <h2 style="font-size:1.4rem">Lo que se está hablando</h2>
+    <p id="vacio" class="ayudita" hidden>Todavía no hay mensajes publicados. Si te animas, puedes escribir el primero.</p>
+    <div id="lista"></div>
+
+    <div class="cuenta">
+      <button class="btn borde chico" id="b-salir" type="button">Salir</button>
+      <button class="btn borde chico" id="b-borrar" type="button">Borrar mis datos</button>
+    </div>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="wrap"><a href="index.html">Inicio</a> · <a href="privacidad.html#comunidad">Privacidad</a> · <a href="aviso-legal.html">Aviso legal</a><br>Esto no es un servicio de terapia ni sanitario. Si algún día lo necesitas, el 024 atiende las 24 horas y es gratuito; en emergencias, el 112.</div></footer>
+
+<script>
+/* ---------- CONFIGURACIÓN (rellenar al desplegar) ---------- */
+const CONFIG = {
+  API: "https://reiniciarse50-foro.reiniciarse50.workers.dev",            // URL del Worker, sin barra final. Vacío = la comunidad aún no está abierta.
+  TURNSTILE: ""       // clave pública de Cloudflare Turnstile (opcional)
+};
+/* --------------------------------------------------------- */
+const $ = id => document.getElementById(id);
+const K = "r50s";
+let sesion = null; try { sesion = localStorage.getItem(K); } catch(e){}
+const guardar = v => { sesion = v; try { v ? localStorage.setItem(K, v) : localStorage.removeItem(K); } catch(e){} };
+
+function aviso(el, txt, tipo){ el.textContent = txt; el.className = "msg " + tipo; el.hidden = false; }
+// si el filtro marca el mensaje, quien escribe ve la ayuda al momento: la revisión puede tardar
+const AYUDA = "Mensaje recibido. Puede tardar en leerse y este espacio no atiende urgencias. Si estás en peligro ahora, llama al 112. Para hablar ya con alguien preparado: 024, gratuito y a cualquier hora.";
+async function api(ruta, metodo, cuerpo){
+  const h = {"Content-Type":"application/json"}; if (sesion) h.Authorization = "Bearer " + sesion;
+  let r;
+  try { r = await fetch(CONFIG.API + ruta, {method:metodo, headers:h, body: cuerpo ? JSON.stringify(cuerpo) : undefined}); }
+  catch(e){ return {ok:false, status:0, j:{error:"No hay conexión. Inténtalo de nuevo en un momento."}}; }
+  let j = {}; try { j = await r.json(); } catch(e){}
+  return {ok:r.ok, status:r.status, j};
+}
+function mostrar(privada){ $("vista-publica").hidden = privada; $("vista-privada").hidden = !privada; }
+
+function fecha(t){
+  const d = new Date(t*1000), dif = (Date.now()-d)/1000;
+  if (dif < 3600) return "hace un rato";
+  if (dif < 86400) return "hoy";
+  return d.toLocaleDateString("es-ES",{day:"numeric",month:"long"});
+}
+function pintar(datos){
+  const lista = $("lista"); lista.textContent = "";
+  $("vacio").hidden = datos.mensajes.length > 0;
+  for (const m of datos.mensajes){
+    const t = document.createElement("article"); t.className = "tarjeta" + (m.rafa ? " rafa" : "");
+    const q = document.createElement("p"); q.className = "quien"; q.textContent = m.apodo;
+    const c = document.createElement("span"); c.className = "cuando"; c.textContent = fecha(m.creado); q.appendChild(c);
+    const x = document.createElement("p"); x.className = "texto"; x.textContent = m.texto;
+    t.append(q, x);
+    for (const r of m.respuestas){
+      const d = document.createElement("div"); d.className = "resp";
+      const q2 = document.createElement("p"); q2.className = "quien"; q2.textContent = r.apodo;
+      const c2 = document.createElement("span"); c2.className = "cuando"; c2.textContent = fecha(r.creado); q2.appendChild(c2);
+      const x2 = document.createElement("p"); x2.className = "texto"; x2.textContent = r.texto;
+      d.append(q2, x2); t.appendChild(d);
+    }
+    const b = document.createElement("button"); b.type = "button"; b.className = "btn borde chico"; b.textContent = "Responder";
+    const f = document.createElement("form"); f.hidden = true; f.noValidate = true;
+    const ta = document.createElement("textarea"); ta.maxLength = 2000; ta.setAttribute("aria-label","Tu respuesta"); ta.style.minHeight = "100px";
+    const nota = document.createElement("p"); nota.className = "msg"; nota.hidden = true;
+    const e = document.createElement("button"); e.className = "btn chico"; e.textContent = "Enviar respuesta";
+    f.append(ta, nota, e); b.onclick = () => { f.hidden = !f.hidden; if (!f.hidden) ta.focus(); };
+    f.onsubmit = async ev => {
+      ev.preventDefault(); const txt = ta.value.trim();
+      if (txt.length < 5) return aviso(nota, "Escribe al menos unas palabras.", "err");
+      e.disabled = true;
+      const r = await api("/api/mensajes","POST",{texto:txt,padre:m.id});
+      e.disabled = false;
+      if (r.ok && r.j.estado === "publicado"){ ta.value = ""; await cargar(); }
+      else if (r.ok){ ta.value = ""; aviso(nota, r.j.ayuda ? AYUDA : "Gracias. Se publicará en cuanto lo revisemos.", "ok"); }
+      else aviso(nota, r.j.error || "No se ha podido enviar.", "err");
+    };
+    const caja = document.createElement("div"); caja.style.marginTop = ".6em"; caja.append(b, f); t.appendChild(caja);
+    if (datos.organizador){
+      const quitar = (id, caja2) => caja2.appendChild(accion("Retirar este mensaje", "retirar", id, "Se borrará esta respuesta. ¿Seguro?"));
+      caja.appendChild(accion("Retirar este mensaje", "retirar", m.id, "Se borrará este mensaje junto con sus respuestas. ¿Seguro?"));
+      t.querySelectorAll(".resp").forEach((d, i) => quitar(m.respuestas[i].id, d));
+    }
+    lista.appendChild(t);
+  }
+}
+function accion(texto, tipo, id, pregunta){
+  const b = document.createElement("button"); b.type = "button"; b.className = "btn borde chico"; b.textContent = texto; b.style.margin = ".4em .4em 0 0";
+  b.onclick = async () => {
+    if (pregunta && !confirm(pregunta)) return;
+    b.disabled = true;
+    const r = await api("/api/moderacion","POST",{accion:tipo,id});
+    if (r.ok) await cargar(); else { b.disabled = false; aviso($("p-msg"), r.j.error || "No se ha podido hacer.", "err"); }
+  };
+  return b;
+}
+const borrarDe = m => accion("Borrar cuenta y mensajes","borrar",m.id,"Se borrarán la cuenta de " + m.apodo + ", sus mensajes y las respuestas escritas debajo. No se puede deshacer. ¿Seguro?");
+async function pintarPanel(){
+  const r = await api("/api/moderacion","GET");
+  if (!r.ok) return;
+  $("panel").hidden = false; $("p-msg").hidden = true;
+  const fila = (titulo, texto, botones) => {
+    const d = document.createElement("div"); d.className = "fila";
+    const a = document.createElement("p"); a.className = "quien"; a.textContent = titulo; d.appendChild(a);
+    if (texto){ const x = document.createElement("p"); x.className = "texto"; x.textContent = texto; d.appendChild(x); }
+    d.append(...botones); return d;
+  };
+  const vacio = t => { const p = document.createElement("p"); p.className = "ayudita"; p.textContent = t; return p; };
+  $("p-pend").replaceChildren(...(r.j.pendientes.length ? r.j.pendientes.map(x => fila((x.riesgo ? "⚠ Posible riesgo · " : "") + x.apodo, x.texto, [accion("Publicar","publicar",x.id), accion("No publicar","retirar",x.id,"Se borrará el mensaje. ¿Seguro?")])) : [vacio("No hay ninguno.")]));
+  const gente = r.j.miembros.filter(m => !m.yo);
+  $("p-gente").replaceChildren(...(gente.length ? gente.map(m => fila(m.apodo + " · " + m.estado, m.email,
+    m.estado === "pendiente" ? [accion("Aprobar","aprobar",m.id), accion("Rechazar","rechazar",m.id,"Se borrará la solicitud. ¿Seguro?")] :
+    m.estado === "aprobado" ? [accion("Bloquear","bloquear",m.id,"Dejará de poder entrar. ¿Bloquear a " + m.apodo + "?"), borrarDe(m)] :
+    [accion("Desbloquear","desbloquear",m.id), borrarDe(m)])) : [vacio("Todavía no hay nadie más.")]));
+}
+async function cargar(){
+  const r = await api("/api/mensajes","GET");
+  if (r.status === 401){ guardar(null); mostrar(false); return false; }
+  if (!r.ok) { return false; }
+  $("quien-soy").textContent = "Dentro como " + r.j.apodo; $("quien-soy").hidden = false;
+  mostrar(true); pintar(r.j);
+  $("panel").hidden = true; if (r.j.organizador) await pintarPanel();
+  if (r.j.video){
+    const v = await api("/api/video-enlace","GET");
+    if (v.ok){ $("video").src = v.j.url; $("caja-video").hidden = false; }
+  }
+  return true;
+}
+
+async function iniciar(){
+  if (!CONFIG.API){
+    for (const f of ["f-alta","f-entrar"]) { $(f).querySelectorAll("input,button").forEach(x => x.disabled = true); }
+    aviso($("a-msg"), "Este espacio todavía no está abierto. Vuelve pronto.", "err");
+    return;
+  }
+  const m = /[#&]t=([\w-]+)/.exec(location.hash);
+  if (m){
+    history.replaceState(null, "", location.pathname);
+    const r = await api("/api/sesion","POST",{token:m[1]});
+    if (r.ok){ guardar(r.j.sesion); }
+    else { aviso($("e-msg"), r.j.error || "El enlace no es válido.", "err"); }
+  }
+  if (sesion) await cargar();
+  if (CONFIG.TURNSTILE){
+    const s = document.createElement("script"); s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js"; s.async = true; document.head.appendChild(s);
+    $("turnstile").dataset.sitekey = CONFIG.TURNSTILE; $("turnstile").hidden = false;
+  }
+}
+
+$("f-alta").onsubmit = async ev => {
+  ev.preventDefault(); const msg = $("a-msg");
+  const email = $("a-email").value.trim(), apodo = $("a-apodo").value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return aviso(msg, "Escribe un correo válido.", "err");
+  if (!/^[A-Za-z0-9ÁÉÍÓÚÜÑáéíóúüñ_\-]{3,20}$/.test(apodo)) return aviso(msg, "El apodo debe tener entre 3 y 20 letras o números, sin espacios.", "err");
+  if (!$("a-ok").checked || !$("a-ok2").checked) return aviso(msg, "Marca las dos casillas para continuar.", "err");
+  $("a-btn").disabled = true;
+  const cf = document.querySelector('[name="cf-turnstile-response"]');
+  const r = await api("/api/alta","POST",{email,apodo,consentimiento:true,mayor:$("a-ok").checked,delicados:$("a-ok2").checked,web:$("a-web").value,cf:cf?cf.value:""});
+  $("a-btn").disabled = false;
+  if (r.ok){
+    aviso(msg, r.j.aprobacion ? "Recibido. Revisamos cada solicitud, normalmente en el mismo día. Cuando esté aprobada, te llegará un enlace al correo (mira también en spam). Si el apodo ya estaba cogido, lo verás con un número detrás." : "Recibido. Te hemos enviado al correo un enlace para entrar (mira también en spam).", "ok");
+    $("f-alta").reset();
+  } else aviso(msg, r.j.error || "No se ha podido enviar. Inténtalo de nuevo.", "err");
+};
+$("f-entrar").onsubmit = async ev => {
+  ev.preventDefault(); const msg = $("e-msg"), email = $("e-email").value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return aviso(msg, "Escribe un correo válido.", "err");
+  $("e-btn").disabled = true;
+  const r = await api("/api/entrar","POST",{email});
+  $("e-btn").disabled = false;
+  if (r.ok) aviso(msg, "Si ese correo tiene acceso, en unos minutos le llegará un enlace (mira también en spam).", "ok");
+  else aviso(msg, r.j.error || "No se ha podido enviar.", "err");
+};
+$("f-nuevo").onsubmit = async ev => {
+  ev.preventDefault(); const msg = $("n-msg"), txt = $("n-texto").value.trim();
+  if (txt.length < 5) return aviso(msg, "Escribe al menos unas palabras.", "err");
+  $("n-btn").disabled = true;
+  const r = await api("/api/mensajes","POST",{texto:txt});
+  $("n-btn").disabled = false;
+  if (r.ok){ $("n-texto").value = ""; aviso(msg, r.j.ayuda ? AYUDA : r.j.estado === "publicado" ? "Publicado." : "Gracias por contarlo. Se publicará en cuanto lo revisemos.", "ok"); if (r.j.estado === "publicado") cargar(); }
+  else aviso(msg, r.j.error || "No se ha podido enviar.", "err");
+};
+$("b-salir").onclick = async () => { await api("/api/salir","POST",{}); guardar(null); location.reload(); };
+$("b-borrar").onclick = async () => {
+  if (!confirm("Se borrarán tu acceso y todos tus mensajes, también las respuestas que otros hayan escrito debajo de ellos. No se puede deshacer. ¿Seguro?")) return;
+  const r = await api("/api/borrar-cuenta","POST",{});
+  if (r.ok){ guardar(null); location.reload(); } else alert("No se ha podido borrar. Escribe a hola@reiniciarse50.com y los borramos.");
+};
+window.addEventListener("hashchange", () => { if (/[#&]t=/.test(location.hash)) iniciar(); });
+iniciar();
+</script>
+</body>
+</html>
