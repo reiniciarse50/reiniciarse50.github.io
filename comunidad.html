@@ -181,7 +181,7 @@ footer a{color:#fff}
 /* ---------- CONFIGURACIÓN (rellenar al desplegar) ---------- */
 const CONFIG = {
   API: "https://reiniciarse50-foro.reiniciarse50.workers.dev",            // URL del Worker, sin barra final. Vacío = la comunidad aún no está abierta.
-  TURNSTILE: ""       // clave pública de Cloudflare Turnstile (opcional)
+  TURNSTILE: "0x4AAAAAAGo8zLM0tnx6IfLW"       // clave pública de Cloudflare Turnstile (opcional)
 };
 /* --------------------------------------------------------- */
 const $ = id => document.getElementById(id);
@@ -322,6 +322,7 @@ $("f-alta").onsubmit = async ev => {
   const cf = document.querySelector('[name="cf-turnstile-response"]');
   const r = await api("/api/alta","POST",{email,apodo,consentimiento:true,mayor:$("a-ok").checked,delicados:$("a-ok2").checked,web:$("a-web").value,cf:cf?cf.value:""});
   $("a-btn").disabled = false;
+  if (window.turnstile){ try{ turnstile.reset(); }catch(e){} }
   if (r.ok){
     aviso(msg, r.j.aprobacion ? "Recibido. Revisamos cada solicitud, normalmente en el mismo día. Cuando esté aprobada, te llegará un enlace al correo (mira también en spam). Si el apodo ya estaba cogido, lo verás con un número detrás." : "Recibido. Te hemos enviado al correo un enlace para entrar (mira también en spam).", "ok");
     $("f-alta").reset();
