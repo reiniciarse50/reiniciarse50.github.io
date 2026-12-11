@@ -11,6 +11,12 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Reiniciarse a los 50, con Rafael Ahumada">
 <meta property="og:description" content="De no estar bien a estar bien. Acompañamiento práctico para hombres de 50 en adelante.">
+<meta property="og:url" content="https://reiniciarse50.com/">
+<meta property="og:image" content="https://reiniciarse50.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un hombre de pie en una carretera vacía, con un sofá al fondo. Texto: De no estar bien a estar bien.">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","@id":"#rafael","name":"Rafael Ahumada García","jobTitle":"Acompañante personal entre iguales","description":"Periodista de formación y autor de dos libros. Acompaña a hombres de 50 años en adelante que quieren volver a ponerse en marcha.","knowsLanguage":["es","ca"]},
@@ -527,13 +533,34 @@ header.top .btn-com:hover{background:#333}
 .test-inv{max-width:40em;margin:2.6rem auto 0;text-align:center}
 .test-inv h3{font-size:1.4rem}
 .test-inv p{color:#57575A}
+
+/* ===== v9: charla, formulario y cabecera A ===== */
+.hero h1{font-size:clamp(2.3rem,6.4vw,4.6rem);max-width:12em;text-wrap:balance}
+.hero .acciones{margin-top:1.6em}
+.hero-cab .lema2{max-width:30em;margin-inline:auto;margin-top:.9em}
+.charla{list-style:none;margin:1.4em auto 0;padding:0;max-width:760px;border-top:1px solid var(--linea)}
+.charla li{padding:15px 0;border-bottom:1px solid var(--linea);font:600 1.06rem/1.45 var(--sans)}
+.charla-pie{max-width:760px;margin:1.4em auto 0;text-align:left}
+.contacto-form{margin-top:3.2rem;max-width:640px}
+.cform{margin-top:1.6rem}
+.cform .campo{margin-top:1.1em}
+.cform .op-txt{font-weight:400;color:#57575A}
+.cform .nota{font-size:.92rem;color:#57575A;margin:.5em 0 0}
+.cform .btn{margin-top:1.4em}
+.cform .estado{margin:1em 0 0;font-weight:600}
+.cform .estado.error{color:#B3261E}
+input[type=email]{width:100%;font:inherit;padding:.8em .95em;border:2px solid #A8A8A1;border-radius:8px;background:#fff;color:var(--tinta);min-height:54px}
+input[type=email]:focus-visible{outline:3px solid #111;outline-offset:1px;border-color:#111}
+.cform .cf-turnstile{margin-top:1.2em}
+.alt-contacto{text-align:center;margin-top:2rem}
+.cform-ok{border:1px solid var(--linea);border-radius:8px;background:#fff;padding:22px;margin-top:1.6rem;font-weight:600}
 </style>
 </head>
 <body>
 <header class="top" id="cab">
   <div class="wrap">
     <a class="marca" href="#">Reiniciarse a los 50<small>con Rafael Ahumada</small></a>
-    <nav class="menu" aria-label="Principal"><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a><a href="#contacto">Contáctame</a></nav>
+    <nav class="menu" aria-label="Principal"><a href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#contacto">Contáctame</a></nav>
     <a class="btn btn-com" href="#comunidad" data-goatcounter-click="menu-comunidad">Aquí hablamos</a>
   </div>
 </header>
@@ -550,19 +577,17 @@ header.top .btn-com:hover{background:#333}
   </div>
   <div class="wrap contenido">
     <div class="hero-cab">
-    <h1>Reiniciarse a los 50</h1>
-    <p class="lema">De no estar bien a estar bien.</p>
-    <p class="lema2">Tú también puedes volver a ponerte en marcha.</p>
-    <div class="aviso-fase" style="max-width:760px;margin:1.6rem auto 0;padding:1.4rem 1.6rem;border:1px solid #C9C9C2;border-radius:14px;background:#F4F4F1;color:#111;text-align:center;font-size:1.1rem;line-height:1.6">
-      <p style="margin:0;font-weight:800;font-size:1.5rem;color:#111">Estoy en fase de conversaciones iniciales</p>
+    <h1>De no estar bien a estar bien.</h1>
+    <p class="lema2">Habla conmigo 15 minutos, gratis. Sin compromiso y sin grabar nada.</p>
+    <div class="acciones">
+      <a class="btn" href="cuestionario.html" data-goatcounter-click="hero-test">Haz el test gratis (3 min)</a>
+      <a class="btn borde" href="https://m.me/reiniciarse50" target="_blank" rel="noopener" data-goatcounter-click="hero-messenger">Escríbeme por Messenger</a>
     </div>
-    <figure class="video-presentacion" style="max-width:440px;margin:1.6rem auto 0;text-align:center">
+    <figure class="video-presentacion" style="max-width:440px;margin:2rem auto 0;text-align:center">
       <video controls playsinline preload="none" poster="presentacion.jpg" width="720" height="900" style="display:block;width:100%;height:auto;border-radius:14px;background:#111" aria-label="Vídeo de presentación de Rafael Ahumada">
         <source src="presentacion.mp4" type="video/mp4">
       </video>
       <figcaption style="margin-top:.6em">Te lo cuento yo mismo (1 min 14 s)<br><small style="color:#555">Soy yo, con mi voz. El fondo está creado con IA.</small></figcaption>
-      <p style="margin:1rem 0 0"><a class="btn" id="escribeme" href="mailto:hola@reiniciarse50.com">Escríbeme</a></p>
-      <p style="margin:.5rem 0 0;font-size:.95rem">hola@reiniciarse50.com</p>
     </figure>
     </div>
   </div>
@@ -644,31 +669,34 @@ header.top .btn-com:hover{background:#333}
 
 <section class="contacto-sec" id="contacto">
   <div class="wrap">
+    <h2 class="rev titulo-contacto">La charla de 15 minutos, así es</h2>
+    <ul class="charla rev">
+      <li>Hablamos tú y yo por Zoom, 15 minutos como máximo.</li>
+      <li>No se graba, y no tomo notas sin tu permiso por escrito.</li>
+      <li>Te pregunto cómo estás y qué te trae por aquí. Cuentas lo que quieras y, si te apetece, pensamos juntos un primer paso pequeño.</li>
+      <li>No te pregunto por tu historia completa, no diagnostico y no te digo lo que tienes que hacer. No es terapia ni psicología.</li>
+      <li>La cámara es opcional. Puedes hablar solo con voz, o escribirme antes lo que quieras contarme, y cortar cuando quieras.</li>
+    </ul>
+    <p class="charla-pie rev">Para pedirla, usa el formulario de aquí abajo, escribe a <a href="#" data-correo>hola@reiniciarse50.com</a> o ve por Messenger. Te contesto yo mismo, en un máximo de 48 horas hábiles.</p>
+  </div>
+  <div class="wrap contacto-form">
     <h2 class="rev titulo-contacto">Contáctame</h2>
-    <div class="aviso-fase" style="max-width:760px;margin:1.4rem auto 2rem;padding:1.2rem 1.5rem;border:1px solid #C9C9C2;border-radius:14px;background:#F4F4F1;color:#111;text-align:center;line-height:1.55">
-      <p style="margin:0 0 .4em;font-weight:800;font-size:1.2rem">Estoy en fase de conversaciones iniciales</p>
-      <p style="margin:0 0 .6em">Quiero poner en marcha una asesoría para echar una mano a hombres que están en circunstancias como las que yo he vivido.</p>
-      <p style="margin:0">Si quieres contármelo a mí, es así de sencillo: sin formularios y sin compromiso.</p>
-    </div>
-  </div>
-  <div class="wrap contacto-caja">
-    <div class="rev">
-      <p class="lead">¿Me lo cuentas? Escríbeme en dos líneas cómo estás.</p>
-      <p class="correo-gr"><a href="#" data-correo>hola@reiniciarse50.com</a></p>
-      <p>¿Te va mejor Facebook? <a href="https://m.me/reiniciarse50" data-goatcounter-click="boton-messenger" target="_blank" rel="noopener">Escríbeme por Messenger</a> o <a href="https://www.facebook.com/reiniciarse50" data-goatcounter-click="enlace-facebook" target="_blank" rel="noopener">pásate por la página</a> y deja tu comentario.</p>
-    </div>
-    <div class="contacto-acc rev">
-      <h3>¿No sabes cómo empezar?</h3>
-      <p>Vale con algo como «He visto tu web y me veo en una situación parecida».</p>
-      <a class="btn" href="mailto:hola@reiniciarse50.com" data-goatcounter-click="boton-escribeme">Escríbeme</a>
-    </div>
-  </div>
-  <div class="wrap">
-    <ol class="ruta">
-      <li class="rev" style="--i:1"><h3>Me escribes</h3><p>Por correo o por Messenger, como te vaya mejor.</p></li>
-      <li class="rev" style="--i:2"><h3>Te contesto</h3><p>Yo mismo, en un máximo de 48 horas hábiles.</p></li>
-      <li class="rev" style="--i:3"><h3>Si quedamos, hablamos</h3><p>Una videollamada por Zoom de 15 minutos como máximo. No se graba.</p></li>
-    </ol>
+    <p class="lead rev" style="text-align:center">¿Me lo cuentas? Escríbeme en dos líneas cómo estás.</p>
+    <form id="f-contacto" class="cform rev" novalidate>
+      <label class="campo" for="c-nombre">Tu nombre <span class="op-txt">(opcional)</span></label>
+      <input type="text" id="c-nombre" name="nombre" maxlength="60" autocomplete="given-name">
+      <label class="campo" for="c-email">Tu correo, para que pueda contestarte <span class="op-txt">(opcional)</span></label>
+      <input type="email" id="c-email" name="email" maxlength="120" autocomplete="email" inputmode="email">
+      <p class="nota">Sin correo no podré contestarte, pero el mensaje me llega igual.</p>
+      <label class="campo" for="c-mensaje">Tu mensaje</label>
+      <textarea id="c-mensaje" name="mensaje" maxlength="2000" required></textarea>
+      <input type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div class="cf-turnstile" id="c-turnstile" hidden></div>
+      <p class="nota">Uso estos datos solo para contestarte. Más en <a href="privacidad.html">Privacidad y cookies</a>.</p>
+      <button class="btn" type="submit" id="c-btn" data-goatcounter-click="form-contacto">Enviar</button>
+      <p id="c-estado" class="estado" role="status" aria-live="polite"></p>
+    </form>
+    <p class="alt-contacto rev">También puedes escribir a <a href="#" data-correo>hola@reiniciarse50.com</a> o <a href="https://m.me/reiniciarse50" data-goatcounter-click="boton-messenger" target="_blank" rel="noopener">hablarme por Messenger</a>.</p>
   </div>
 </section>
 
@@ -686,7 +714,8 @@ header.top .btn-com:hover{background:#333}
 const $ = id => document.getElementById(id);
 /* ---------- CONFIGURACIÓN (rellenar antes de publicar) ---------- */
 const CONFIG = {
-  FORM_ENDPOINT: "https://formspree.io/f/mgavdbol",                    // p. ej. https://formspree.io/f/xxxxxxx ; vacío = se abre el correo del visitante
+  API: "https://reiniciarse50-foro.reiniciarse50.workers.dev",
+  TURNSTILE: "0x4AAAAAAGo8zLM0tnx6IfLW",
   CORREO_DESTINO: "hola@reiniciarse50.com",
   CAL_URL: "",                          // enlace de Cal.com; vacío = no se muestra
   PRECIO: ""
@@ -745,6 +774,41 @@ if("IntersectionObserver" in window){
   }
   var b=document.getElementById('escribeme');
   if(b) b.addEventListener('click',function(){cuenta('boton-escribeme');});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById("f-contacto"); if(!f) return;
+  var C=(typeof CONFIG!=="undefined")?CONFIG:{};
+  var cf=document.getElementById("c-turnstile");
+  if(C.TURNSTILE && cf){
+    var s=document.createElement("script"); s.src="https://challenges.cloudflare.com/turnstile/v0/api.js"; s.async=true; document.head.appendChild(s);
+    cf.dataset.sitekey=C.TURNSTILE; cf.hidden=false;
+  }
+  var est=document.getElementById("c-estado"), btn=document.getElementById("c-btn");
+  function di(txt,err){ est.textContent=txt; est.className="estado"+(err?" error":""); }
+  f.addEventListener("submit",async function(e){
+    e.preventDefault();
+    var d=new FormData(f), mensaje=String(d.get("mensaje")||"").trim();
+    if(mensaje.length<5){ di("Escribe un mensaje, aunque sean dos líneas.",true); return; }
+    var tok=f.querySelector('[name="cf-turnstile-response"]');
+    btn.disabled=true; di("Enviando…");
+    try{
+      var r=await fetch(C.API+"/api/contacto",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+        nombre:String(d.get("nombre")||""), email:String(d.get("email")||""), mensaje:mensaje, web:String(d.get("web")||""), cf:tok?tok.value:""})});
+      var j=await r.json().catch(function(){return {};});
+      if(r.ok && j.ok){
+        var extra=j.riesgo?' Si estás en peligro, llama al 112. Si piensas en hacerte daño, al 024.':'';
+        var ok=document.createElement("div"); ok.className="cform-ok"; ok.setAttribute("role","status");
+        ok.textContent="Mensaje enviado. Gracias por escribirme. Si has dejado tu correo, te contesto en un máximo de 48 horas hábiles."+extra;
+        f.replaceWith(ok);
+        if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:"form-contacto-enviado",title:"form-contacto-enviado",event:true});
+      } else {
+        di(j.error||"No se ha podido enviar. Escribe a hola@reiniciarse50.com.",true); btn.disabled=false;
+        if(window.turnstile){ try{ turnstile.reset(); }catch(x){} }
+      }
+    }catch(x){ di("No se ha podido enviar. Escribe a hola@reiniciarse50.com.",true); btn.disabled=false; }
+  });
 })();
 </script>
 <script data-goatcounter="https://reiniciarse50.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
