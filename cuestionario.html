@@ -189,7 +189,7 @@ ESCALA.forEach((t,i) => { const b = document.createElement("button"); b.type = "
     setTimeout(() => { bloqueado = false; if (n < T_FRASES.length-1) { n++; pintar(); $("frase").focus({preventScroll:true}); } else terminar(); }, 180); };
   $("escala").appendChild(b); });
 function terminar(){ const p = tPerfil(tPuntuar(resp)); $("r-titulo").textContent = p.titulo; $("r-texto").textContent = p.pincelada; vista("resultado"); $("r-titulo").focus(); window.goatcounter?.count?.({path:"test-terminado",event:true}); }
-const arrancar = () => { n = 0; resp = []; $("r-msg").hidden = true; $("r-btn").disabled = false; vista("preguntas"); pintar(); $("frase").focus(); };
+const arrancar = () => { window.goatcounter?.count?.({path:"test-empezado",event:true}); n = 0; resp = []; $("r-msg").hidden = true; $("r-btn").disabled = false; vista("preguntas"); pintar(); $("frase").focus(); };
 $("empezar").onclick = arrancar; $("repetir").onclick = arrancar;
 $("atras").onclick = () => { if (!bloqueado && n > 0) { n--; pintar(); } };
 function aviso(texto, ok){ const m = $("r-msg"); m.textContent = texto; m.className = "msg " + (ok ? "ok" : "err"); m.hidden = false; }
@@ -202,7 +202,7 @@ $("f-res").addEventListener("submit", async e => {
     const r = await fetch(CONFIG.API + "/api/resultado", {method:"POST", headers:{"Content-Type":"application/json"},
       body: JSON.stringify({nombre:$("r-nombre").value, email:$("r-email").value, consentimiento:true, web:$("r-web").value, respuestas:resp})});
     const j = await r.json().catch(() => ({}));
-    if (r.ok) return aviso("Enviado. Mira tu correo y, si no lo ves, la carpeta de correo no deseado.", true);
+    if (r.ok) { window.goatcounter?.count?.({path:"test-correo-enviado",event:true}); return aviso("Enviado. Mira tu correo y, si no lo ves, la carpeta de correo no deseado.", true); }
     aviso(j.error || "No se ha podido enviar. Prueba dentro de un rato.");
   } catch { aviso("No hay conexión. Prueba otra vez."); }
   $("r-btn").disabled = false;
