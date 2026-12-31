@@ -309,6 +309,25 @@ footer nav{gap:0 22px}
   footer{padding:20px 0 32px}
 }
 .sobre-sec{background:var(--cielo)}
+/* ritmo vertical: el mismo aire arriba y abajo en cada bloque, alternando blanco y gris */
+:root{--sep:88px}
+@media(max-width:700px){:root{--sep:48px}}
+main>section{padding:var(--sep) 0!important}
+main>section.hero{padding:0!important}
+.hero .contenido{padding-bottom:var(--sep)!important}
+main>section .wrap h2:first-child,main>section .wrap>div>h2:first-child,.dos>div>h2{margin-top:0!important}
+main>section .wrap>:last-child,main>section .wrap>:last-child>:last-child,main>section .wrap>:last-child>:last-child>:last-child{margin-bottom:0!important}
+.contacto-sec .contacto-form{margin-top:0!important}
+#contacto{background:var(--cielo)}
+.form-sec{background:#fff}
+main>section .wrap.dos{margin-top:0}
+.dos>div>:last-child{margin-bottom:0!important}
+/* letra: un tamaño para los títulos de bloque, uno para el texto y uno para las notas */
+main>section:not(.hero) h2,main>section .cita{font-size:clamp(1.7rem,3vw,2.2rem)!important;font-weight:800!important;line-height:1.15!important;letter-spacing:-.02em!important}
+main>section:not(.hero) :is(p:not(.cita),li,summary,label,figcaption){font-size:18px!important;line-height:1.6}
+main>section.hero figcaption{font-size:18px}
+main>section:not(.hero) p.nota,main>section small{font-size:15px!important}
+main>section a.btn,main>section button.btn{font-size:17px!important}
 </style>
 </head>
 <body>
@@ -420,6 +439,9 @@ footer nav{gap:0 22px}
     </ul>
     <p class="charla-pie">Para pedirla, usa el formulario de aquí abajo, escribe a <a href="mailto:hola@reiniciarse50.com" data-correo data-goatcounter-click="boton-escribeme">hola@reiniciarse50.com</a> o ve por Messenger. Te contesto yo mismo, en un máximo de 48 horas hábiles.</p>
   </div>
+</section>
+
+<section class="contacto-sec form-sec" aria-label="Contáctame">
   <div class="wrap contacto-form">
     <h2 class="titulo-contacto">Contáctame</h2>
     <p class="lead" style="text-align:center">¿Me lo cuentas? Escríbeme en dos líneas cómo estás.</p>
