@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Test corto · Reiniciarse a los 50</title>
 <meta name="description" content="Test corto y gratuito, de 20 frases, para hombres de 50 en adelante.">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="icono-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://reiniciarse50.com/cuestionario.html">
 <style>
 @font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url(bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(inter-latin-700-normal.woff2) format("woff2")}
-:root{--medianoche:#111;--indigo:#111;--amanecer:#111;--sol:#111;--cielo:#F4F4F1;--tinta:#111;--gris:#57575A;--linea:#DCDCD6;--error:#111;
---display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+:root{--medianoche:#111;--indigo:#111;--amanecer:#111;--sol:#111;--cielo:#F4F4F1;--tinta:#111;--gris:#57575A;--linea:#DCDCD6;--error:#111;--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
@@ -20,79 +22,49 @@ body{margin:0;background:#fff;color:var(--tinta);font:18px/1.6 var(--sans)}
 a{color:var(--indigo)}
 :focus-visible{outline:3px solid var(--amanecer);outline-offset:3px}
 .wrap{width:min(100% - 32px,780px);margin-inline:auto}
-h1,h2,h3{font-family:var(--display);margin:0 0 .5em;line-height:1.08;letter-spacing:-.02em}
-h1{font-size:clamp(2.1rem,6.4vw,3.4rem);font-weight:800;color:#fff}
+h1,h2{font-family:var(--display);margin:0 0 .5em;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,6.4vw,3.4rem);font-weight:800}
 h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:800}
 p{margin:0 0 1em}
 .top{background:var(--medianoche);padding:14px 0}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(100% - 32px,780px)}
 .top a{color:#fff;font:800 1.1rem var(--display);text-decoration:none}
-.top small{color:#C7C7C2;font-size:.9rem}
-.ayuda{background:#F4F4F1;border-bottom:3px solid var(--amanecer);padding:10px 0;font-size:.98rem}
-.ayuda .wrap{text-align:center}
-.hero{background:var(--medianoche);color:#fff;padding:clamp(36px,7vw,70px) 0 clamp(34px,6vw,56px)}
-.hero .lead{font-size:1.2rem;color:#333;max-width:34em}
+.hero{padding:clamp(36px,7vw,70px) 0 clamp(34px,6vw,56px)}
 section{padding:clamp(34px,6vw,60px) 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--amanecer);color:var(--medianoche);font:700 1.05rem/1 var(--sans);padding:1.05em 1.7em;border:0;border-radius:999px;cursor:pointer;text-decoration:none;min-height:52px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--amanecer);font:700 1.05rem/1 var(--sans);padding:1.05em 1.7em;border:0;cursor:pointer;text-decoration:none;min-height:52px}
 .btn:hover{background:#333}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
-.btn.borde{background:transparent;color:var(--indigo);box-shadow:inset 0 0 0 2px var(--indigo)}
+.btn.borde{background:transparent;box-shadow:inset 0 0 0 2px var(--indigo)}
 .btn.chico{min-height:42px;padding:.7em 1.2em;font-size:.95rem}
-.pasos{display:grid;gap:12px;margin:1.4em 0 0;padding:0;list-style:none;counter-reset:p}
-@media(min-width:700px){.pasos{grid-template-columns:repeat(3,1fr)}}
-.pasos li{counter-increment:p;background:var(--cielo);border-radius:18px;padding:20px 20px 18px}
-.pasos li::before{content:counter(p);display:block;font:800 2rem/1 var(--display);color:var(--amanecer);margin-bottom:.2em}
-.pasos li p{margin:0;font-size:1rem;line-height:1.5}
-.normas{background:var(--cielo);border-radius:20px;padding:22px 26px}
-.normas ol{margin:.4em 0 0;padding-left:1.3em}
-.normas li{margin-bottom:.5em}
 form{display:grid;gap:14px;margin-top:1.2em}
 label{font-weight:700;display:block;margin-bottom:4px}
-input[type=email],input[type=text],textarea{width:100%;font:inherit;padding:14px 16px;border:2px solid var(--linea);border-radius:12px;background:#fff;color:var(--tinta)}
-input:focus,textarea:focus{border-color:var(--indigo);outline:none}
-textarea{min-height:140px;resize:vertical}
+input[type=email],input[type=text]{width:100%;font:inherit;padding:14px 16px;border:2px solid var(--linea);border-radius:12px;background:#fff;color:var(--tinta)}
+input:focus{border-color:var(--indigo);outline:none}
 .ayudita{font-size:.92rem;color:var(--gris);margin:4px 0 0}
 .chk{display:flex;gap:12px;align-items:flex-start;font-size:.98rem;font-weight:400}
 .chk input{width:24px;height:24px;margin-top:3px;flex:none}
 .msg{padding:14px 16px;border-radius:12px;margin:0}
 .msg.ok{background:#F4F4F1;border-left:6px solid #111}
 .msg.err{background:#fff;border:2px solid #111;font-weight:600}
-.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.tarjeta{border:2px solid var(--linea);border-radius:18px;padding:20px 22px;margin:0 0 16px;background:#fff}
-.tarjeta.rafa{border-color:var(--amanecer);background:#F4F4F1}
-.tarjeta .quien{font-weight:700;margin:0 0 .3em}
-.tarjeta .cuando{font-weight:400;color:var(--gris);font-size:.9rem;margin-left:.5em}
-.tarjeta .texto{white-space:pre-wrap;margin:0 0 .8em;overflow-wrap:anywhere}
+.trampa{width:1px;height:1px;overflow:hidden}
 .resp{margin:.8em 0 0 .6em;padding:12px 0 0 16px;border-left:4px solid var(--linea)}
 .resp .texto{margin:0 0 .4em}
-.nuevo{background:var(--cielo);border-radius:20px;padding:22px 24px;margin:0 0 26px}
-.video{margin:0 0 26px}
-.video video{display:block;width:100%;max-width:440px;height:auto;border-radius:14px;background:#111;margin:0 auto}
 footer{background:#111;color:#C7C7C2;padding:24px 0;font-size:.95rem}
-footer a{color:var(--sol)}
-.cuenta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6em}
-.sr{position:absolute;left:-9999px}
-/* blanco y negro, como la portada */
 .btn{color:#fff;border-radius:6px}
 .btn.borde{color:#111}
 .hero{background:#fff;color:#111;border-bottom:1px solid var(--linea);text-align:center}
 h1{color:#111}
 .hero h1{margin:0}
-.hero .lead{margin:.8em auto 0}
-.normas{border-radius:8px}
 footer a{color:#fff}
-.panel{border:2px solid #111;border-radius:8px;padding:20px 22px;margin-bottom:28px}
-.panel .fila{border-top:1px solid var(--linea);padding:12px 0}
-.panel .fila p{margin:0;overflow-wrap:anywhere}
-/* test */
 .hero p{margin:.8em auto 0;max-width:32em;color:var(--gris)}
 .barra{height:6px;background:#E4E4DF;border-radius:99px;overflow:hidden}
 .barra i{display:block;height:100%;width:0;background:#111}
 .cuenta-t{font-size:.95rem;color:var(--gris);margin:10px 0 0}
 #frase{font-size:clamp(1.5rem,5vw,2rem);margin:.9em 0 .3em;min-height:2.3em}
 .escala{display:grid;gap:10px;margin:1.2em 0}
-@media(min-width:700px){.escala{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:700px){
+  .escala{grid-template-columns:repeat(5,1fr)}
+}
 .escala button{font:600 1rem var(--sans);min-height:56px;padding:10px 6px;border:2px solid var(--linea);border-radius:8px;background:#fff;color:#111;cursor:pointer}
 .escala button:hover,.escala button[aria-pressed=true]{border-color:#111}
 .escala button[aria-pressed=true]{background:#111;color:#fff}
@@ -101,6 +73,8 @@ h2[tabindex="-1"]:focus,h2[tabindex="-1"]:focus-visible{outline:none}
 .caja-r p{font-size:1.15rem;margin:0}
 .trampa{position:absolute;left:-9999px}
 #inicio .btn{margin-top:.4em}
+/* zonas pulsables de 44 px */
+.top a,footer a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
@@ -133,6 +107,7 @@ h2[tabindex="-1"]:focus,h2[tabindex="-1"]:focus-visible{outline:none}
       <p id="r-msg" class="msg" role="status" hidden></p>
       <div><button class="btn" type="submit" id="r-btn">Recibir mi resultado completo</button></div>
     </form>
+    <p style="margin-top:1.6em">¿Quieres hablarlo? <a href="index.html#contacto" data-goatcounter-click="test-escribeme">Escríbeme</a> o entra en <a href="comunidad.html" data-goatcounter-click="test-comunidad">Aquí hablamos</a>.</p>
     <p style="margin-top:1.6em"><button class="btn borde chico" type="button" id="repetir">Repetir el test</button></p>
   </div>
 </div></section>
