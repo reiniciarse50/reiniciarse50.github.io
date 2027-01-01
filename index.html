@@ -328,13 +328,17 @@ main>section:not(.hero) :is(p:not(.cita),li,summary,label,figcaption){font-size:
 main>section.hero figcaption{font-size:18px}
 main>section:not(.hero) p.nota,main>section small{font-size:15px!important}
 main>section a.btn,main>section button.btn{font-size:17px!important}
+.libro-caja{display:flex;gap:40px;align-items:center;justify-content:center}
+.libro-caja img{width:180px;height:auto;flex:none;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.libro-caja>div{max-width:34em}
+@media(max-width:700px){.libro-caja{flex-direction:column;gap:24px;text-align:center}.libro-caja img{width:150px}}
 </style>
 </head>
 <body>
 <header class="top" id="cab">
   <div class="wrap">
     <a class="marca" href="#">Reiniciarse a los 50<small>con Rafael Ahumada</small></a>
-    <nav class="menu" aria-label="Principal"><a href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#contacto">Contáctame</a></nav>
+    <nav class="menu" aria-label="Principal"><a href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a><a href="#libro">El libro</a><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#contacto">Contáctame</a></nav>
     <a class="btn btn-com" href="#comunidad" data-goatcounter-click="menu-comunidad">Aquí hablamos</a>
   </div>
 </header>
@@ -356,6 +360,17 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
       </video>
       <figcaption style="margin-top:.6em">Te lo cuento yo mismo (1 min 14 s)<br><small style="color:#555">Soy yo, con mi voz. El fondo está creado con IA.</small></figcaption>
     </figure>
+    </div>
+  </div>
+</section>
+
+<section class="libro-sec" id="libro">
+  <div class="wrap libro-caja">
+    <img loading="lazy" src="libro-portada.jpg" alt="Portada de «Crisis de los 50: confesiones de un pringao»" width="202" height="332">
+    <div>
+      <h2>Mi currículum, en un libro</h2>
+      <p>«Crisis de los 50: confesiones de un pringao», que firmo como Miguel García. El principio se lee gratis, sin registrarte.</p>
+      <p><a class="btn" href="libro.html" data-goatcounter-click="portada-libro">Leer gratis</a></p>
     </div>
   </div>
 </section>
