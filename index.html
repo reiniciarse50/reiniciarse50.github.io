@@ -81,7 +81,7 @@ details{border-bottom:1px solid rgba(255,255,255,.18)}
 summary{cursor:pointer;font:700 1.2rem/1.35 var(--display);padding:20px 40px 20px 0;list-style:none;position:relative;letter-spacing:-.01em}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";position:absolute;right:4px;top:14px;font:400 2rem/1 var(--sans);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
+details[open]:not(.plegable)>summary::after{transform:rotate(45deg)}
 details p{margin:0 0 1.2em;max-width:40em}
 footer{padding:34px 0 60px;font-size:.95rem}
 footer .wrap{display:grid;gap:10px}
@@ -350,6 +350,42 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
 .enc.solo{margin:0;border:0}.enc.solo li{border:0;padding:0}
 .historia{text-align:center;margin-top:2em}
 .video-libro{max-width:280px}.enc.solo h2,.enc h2{margin:0 0 .4em}.enc{margin-top:0;border:0}.enc li{border:0;padding:0 0 22px}
+main>section.cita-sec{padding-bottom:0!important}
+.explica{max-width:34em;margin:0 auto 1.8em;text-align:center}
+.enc h3{font-size:1.3rem;margin:0 0 .3em}
+main>section.dos-sec{background:#fff}
+main>section#contacto.form-sec{background:var(--cielo)}
+@media(min-width:1000px){
+header.top .wrap{padding:22px 0}
+header.top .marca{font-size:1.7rem}
+header.top .marca small{font-size:1rem}
+header.top .menu{gap:36px}
+header.top .menu a{font-size:1.25rem}
+header.top .btn-com{font-size:1.25rem;padding:.85em 1.6em;min-height:58px}
+.hero .contenido{padding-top:170px!important}
+#quien,#faq,#contacto,#espacio,#encontrar{scroll-margin-top:110px}
+}
+main>section#espacio{background:#111;color:#fff;text-align:center}
+#espacio .wrap{max-width:38em}
+#espacio h2{color:#fff}
+#espacio p{color:#fff}
+#espacio .gancho{font-size:1.3rem;font-weight:600;line-height:1.45}
+#espacio .btn{background:#fff;color:#111;margin:.4em 0 1.2em;text-align:center}
+#espacio .nota{color:#C7C7C2;font-size:.92rem;margin:0}
+.plegable>summary{display:none}
+details.plegable{border:0!important}
+details.plegable>summary::after{position:static!important;transform:none!important}
+@media(max-width:600px){
+body{font-size:17px}
+main>section{padding-top:28px!important;padding-bottom:28px!important}
+main>section.cita-sec{padding-bottom:0!important}
+.hero video{max-width:230px!important;margin-left:auto;margin-right:auto}
+.plegable>summary{display:flex;justify-content:center;align-items:center;min-height:50px;border:2px solid #111;border-radius:6px;font-weight:700;list-style:none;cursor:pointer;margin:0 0 12px;padding:0 1em}
+.plegable>summary::-webkit-details-marker{display:none}
+.plegable>summary::after{content:"+";margin-left:.6em;font-size:1.3rem}
+.plegable[open]>summary::after{content:"–"}
+#contacto textarea{min-height:90px}
+}
 </style>
 </head>
 <body>
@@ -380,8 +416,14 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
 
 <section class="enc-sec" id="encontrar">
   <div class="wrap">
+    <h2>Qué vas a encontrar aquí</h2>
+    <div class="explica">
+      <p>Reiniciarse a los 50 es un proyecto entre iguales para hombres de 50 en adelante.</p>
+      <p>Pasados los 50, a muchos nos cambia el paisaje: una separación, unos hijos que ya hacen su vida fuera de casa, un trabajo que se acaba o, sin más, los años que van cayendo. Y un día te ves descolocado, sin saber hacia dónde tirar.</p>
+      <p>Estoy empezando y busco hombres que estén en ese punto para acompañarlos: me cuentas lo que te pasa y buscamos juntos qué caminos hay.</p>
+    </div>
     <ul class="enc">
-<li><h2>Alguien que te escucha</h2><p>15 minutos por Zoom, gratis y sin grabar nada.</p><a class="btn" href="charla.html" data-goatcounter-click="enc-charla">Así es la charla</a></li>
+<li><h3>Alguien que te escucha</h3><p>15 minutos por Zoom, gratis y sin grabar nada.</p><a class="btn" href="charla.html" data-goatcounter-click="enc-charla">Así es la charla</a></li>
     </ul>
     <p class="enc-nota">No es terapia ni coaching. Si lo que te pasa necesita a un profesional, te lo digo claro.</p>
   </div>
@@ -389,9 +431,7 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
 
 <section class="cita-sec"><div class="wrap"><p class="cita cita-top">No tengo una solución para ti. Pero sí estoy aquí para <span>acompañarte</span> mientras la encuentras.</p></div></section>
 
-<section class="enc-sec" id="espacio"><div class="wrap"><ul class="enc solo">
-<li><h2>Un espacio privado</h2><p>Para hombres de 50 en adelante. Entras con un apodo y, si prefieres, solo lees. Está empezando: puedes ser de los primeros.</p><a class="btn borde" href="comunidad.html" data-goatcounter-click="enc-comunidad">Aquí hablamos</a></li>
-</ul></div></section>
+
 
 <section class="sobre-sec" id="quien">
   <div class="wrap">
@@ -404,7 +444,7 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
       <p>Lo primero es escucharte bien, y eso sé hacerlo. Después buscamos juntos qué caminos hay. Atajos no, pero caminos sí.</p>
       <h3 class="historia">Mi historia</h3>
       <p>No vengo a dar lecciones: soy uno más. El principio de mi libro se lee gratis.</p>
-      <video class="video-libro" controls playsinline preload="none" poster="libro-poster.jpg" width="720" height="1280" aria-label="Rafael Ahumada presenta su libro"><source src="libro.mp4" type="video/mp4"></video>
+      <details class="plegable " open><summary>Ver el vídeo de mi libro</summary><video class="video-libro" controls playsinline preload="none" poster="libro-poster.jpg" width="720" height="1280" aria-label="Rafael Ahumada presenta su libro"><source src="libro.mp4" type="video/mp4"></video></details>
       <p class="centrado"><a class="btn" href="libro.html" data-goatcounter-click="quien-libro">Leer el principio gratis</a></p>
       </div>
       </div>
@@ -412,17 +452,25 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
   </div>
 </section>
 
+<section class="enc-sec" id="espacio"><div class="wrap">
+  <h2>Un espacio privado para hablar</h2>
+  <p class="gancho">¿Prefieres no charlar cara a cara? Deja escrita tu vivencia y lee las de otros como nosotros.</p>
+  <p>Para hombres de 50 en adelante. Entras con un apodo y, si quieres, solo lees. Cada mensaje se revisa antes de publicarse.</p>
+  <a class="btn" href="comunidad.html" data-goatcounter-click="enc-comunidad">Pedir entrar en Aquí hablamos</a>
+  <p class="nota">Se pide con tu correo, que los demás miembros no ven. Está empezando: puedes ser de los primeros.</p>
+</div></section>
+
 <section class="dos-sec">
   <div class="wrap faq-caja">
     <div id="faq">
       <h2>Preguntas que quizá te hagas</h2>
-      <details><summary>¿Esto es terapia?</summary><p>No. No soy psicólogo ni médico y no diagnostico ni trato nada. Si lo que te pasa necesita a un profesional, te lo digo y te ayudo a dar el paso.</p></details>      <details><summary>¿Tienes alguna formación para esto?</summary><p>No soy psicólogo ni coach titulado. Me formé en coaching sistémico, con 70 horas de cursos de Foment del Treball. Lo que de verdad aporto es saber escuchar y haber pasado por lo mismo.</p></details>
+      <details class="plegable faqs" open><summary>Ver las preguntas</summary><details><summary>¿Esto es terapia?</summary><p>No. No soy psicólogo ni médico y no diagnostico ni trato nada. Si lo que te pasa necesita a un profesional, te lo digo y te ayudo a dar el paso.</p></details>      <details><summary>¿Tienes alguna formación para esto?</summary><p>No soy psicólogo ni coach titulado. Me formé en coaching sistémico, con 70 horas de cursos de Foment del Treball. Lo que de verdad aporto es saber escuchar y haber pasado por lo mismo.</p></details>
     <details><summary>¿Cuánto cuesta?</summary><p>De momento nada: estoy en fase de conversaciones iniciales, y la charla es gratuita.</p></details>
     
     <details><summary>No me gusta hablar de mis cosas. ¿Tengo que contarlo todo?</summary><p>No. Cuentas lo que quieras, a tu ritmo. Nadie más tiene por qué enterarse.</p></details>
     <details><summary>¿Se graba la llamada?</summary><p>Nunca. Ahora mismo tampoco guardo notas. Si algún día las tomo, será solo con tu permiso por escrito.</p></details>
     
-    <details><summary>Estoy en un mal momento de verdad. ¿Esto me sirve?</summary><p>Si llevas semanas sin poder con el día a día, si bebes más de la cuenta o el dolor es más fuerte que las ganas, primero necesitas a un profesional. Pide cita con tu médico de cabecera; si es urgente, tienes los teléfonos al pie de esta página. Después, si quieres, hablamos.</p></details>
+    <details><summary>Estoy en un mal momento de verdad. ¿Esto me sirve?</summary><p>Si llevas semanas sin poder con el día a día, si bebes más de la cuenta o el dolor es más fuerte que las ganas, primero necesitas a un profesional. Pide cita con tu médico de cabecera; si es urgente, tienes los teléfonos al pie de esta página. Después, si quieres, hablamos.</p></details></details>
     </div>
   </div>
 </section>
@@ -519,4 +567,8 @@ document.querySelectorAll("[data-correo]").forEach(a=>{a.textContent=CONFIG.CORR
 })();
 </script>
 <script data-goatcounter="https://reiniciarse50.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+if(matchMedia('(max-width:600px)').matches){document.querySelectorAll('.plegable').forEach(function(d){d.open=false});
+document.querySelectorAll('a[href="#faq"]').forEach(function(a){a.addEventListener('click',function(){var d=document.querySelector('.plegable.faqs');if(d)d.open=true})})}
+</script>
 </body></html>
