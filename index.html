@@ -332,14 +332,32 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
 .libro-caja img{width:180px;height:auto;flex:none;box-shadow:0 6px 24px rgba(0,0,0,.25)}
 .libro-caja>div{max-width:34em}
 @media(max-width:700px){.libro-caja{flex-direction:column;gap:24px;text-align:center}.libro-caja img{width:150px}}
+.enc-sec{background:var(--cielo)}
+.enc-sec .wrap{max-width:760px}
+.enc-sec h2{text-align:center}
+.enc{list-style:none;margin:1.4em 0 0;padding:0;border-top:1px solid var(--linea)}
+.enc li{padding:22px 0;border-bottom:1px solid var(--linea);text-align:center}
+.enc h3{margin:0 0 .3em}.enc p{margin:0 auto .9em;max-width:30em}
+.enc-nota{text-align:center;color:var(--gris);margin-top:1.4em}
+.sobre-sec{background:#fff}
+.sobre-sec .sobre-cuerpo{display:block;max-width:700px;margin-inline:auto}
+.video-libro{display:block;width:100%;max-width:360px;height:auto;margin:1.4em auto;border-radius:14px;background:#111}
+.centrado{text-align:center}
+.dos-sec{background:var(--cielo)}
+.faq-caja{max-width:760px}
+.form-sec#contacto{background:#fff}
+.cita-sec .cita{text-align:center;max-width:22em;margin:0 auto}
+.enc.solo{margin:0;border:0}.enc.solo li{border:0;padding:0}
+.historia{text-align:center;margin-top:2em}
+.video-libro{max-width:280px}.enc.solo h2,.enc h2{margin:0 0 .4em}.enc{margin-top:0;border:0}.enc li{border:0;padding:0 0 22px}
 </style>
 </head>
 <body>
 <header class="top" id="cab">
   <div class="wrap">
     <a class="marca" href="#">Reiniciarse a los 50<small>con Rafael Ahumada</small></a>
-    <nav class="menu" aria-label="Principal"><a href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a><a href="#libro">El libro</a><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#contacto">Contáctame</a></nav>
-    <a class="btn btn-com" href="#comunidad" data-goatcounter-click="menu-comunidad">Aquí hablamos</a>
+    <nav class="menu" aria-label="Principal"><a href="comunidad.html" data-goatcounter-click="menu-comunidad">Aquí hablamos</a><a href="#quien">Quién soy</a><a href="#faq">Preguntas</a><a href="#contacto">Contáctame</a></nav>
+    <a class="btn btn-com" href="cuestionario.html" data-goatcounter-click="menu-test">Test gratis</a>
   </div>
 </header>
 
@@ -349,79 +367,53 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
   <div class="wrap contenido">
     <div class="hero-cab">
     <h1>De no estar bien a estar bien.</h1>
-    <p class="lema2">Habla conmigo 15 minutos, gratis. Sin compromiso y sin grabar nada.</p>
-    <div class="acciones">
-      <a class="btn" href="cuestionario.html" data-goatcounter-click="hero-test">Haz el test gratis (3 min)</a>
-      <a class="btn borde" href="https://m.me/reiniciarse50" target="_blank" rel="noopener" data-goatcounter-click="hero-messenger">Escríbeme por Messenger</a>
-    </div>
+    <p class="lema2">Hay muchos hombres de más de 50 bloqueados, perdidos, sin saber qué camino coger. Yo he estado ahí, y sé lo que cuesta confesarle a alguien lo que de verdad te pasa.</p>
     <figure class="video-presentacion" style="max-width:440px;margin:2rem auto 0;text-align:center">
       <video controls playsinline preload="none" poster="presentacion.jpg" width="720" height="900" style="display:block;width:100%;height:auto;border-radius:14px;background:#111" aria-label="Vídeo de presentación de Rafael Ahumada">
         <source src="presentacion.mp4" type="video/mp4">
       </video>
-      <figcaption style="margin-top:.6em">Te lo cuento yo mismo (1 min 14 s)<br><small style="color:#555">Soy yo, con mi voz. El fondo está creado con IA.</small></figcaption>
+      <figcaption style="margin-top:.6em">Te lo cuento yo mismo (1 min 14 s)<br><small style="color:#555">Soy yo, con mi voz.</small></figcaption>
     </figure>
     </div>
   </div>
 </section>
 
-<section class="libro-sec" id="libro">
-  <div class="wrap libro-caja">
-    <img loading="lazy" src="libro-portada.jpg" alt="Portada de «Crisis de los 50: confesiones de un pringao»" width="202" height="332">
-    <div>
-      <h2>Mi currículum, en un libro</h2>
-      <p>«Crisis de los 50: confesiones de un pringao», que firmo como Miguel García. El principio se lee gratis, sin registrarte.</p>
-      <p><a class="btn" href="libro.html" data-goatcounter-click="portada-libro">Leer gratis</a></p>
-    </div>
+<section class="enc-sec" id="encontrar">
+  <div class="wrap">
+    <ul class="enc">
+<li><h2>Alguien que te escucha</h2><p>15 minutos por Zoom, gratis y sin grabar nada.</p><a class="btn" href="charla.html" data-goatcounter-click="enc-charla">Así es la charla</a></li>
+    </ul>
+    <p class="enc-nota">No es terapia ni coaching. Si lo que te pasa necesita a un profesional, te lo digo claro.</p>
   </div>
 </section>
+
+<section class="cita-sec"><div class="wrap"><p class="cita cita-top">No tengo una solución para ti. Pero sí estoy aquí para <span>acompañarte</span> mientras la encuentras.</p></div></section>
+
+<section class="enc-sec" id="espacio"><div class="wrap"><ul class="enc solo">
+<li><h2>Un espacio privado</h2><p>Para hombres de 50 en adelante. Entras con un apodo y, si prefieres, solo lees. Está empezando: puedes ser de los primeros.</p><a class="btn borde" href="comunidad.html" data-goatcounter-click="enc-comunidad">Aquí hablamos</a></li>
+</ul></div></section>
 
 <section class="sobre-sec" id="quien">
   <div class="wrap">
-    <p class="cita cita-top">No tengo una solución para ti. Pero sí estoy aquí para <span>acompañarte</span> mientras la encuentras.</p>
+    
     <div class="sobre-cuerpo">
-      <figure class="retrato" id="foto-rafa"><img loading="lazy" src="rafa.jpg" alt="Rafael Ahumada" width="800" height="1000" onerror="this.closest('figure').hidden=true"></figure>
+      
       <div>
         <h2>Quién soy</h2>
-      <p>Me llamo Rafael Ahumada García y tengo 56 años. He tenido que reinventarme más de una vez: trabajos precarios, una separación, mudanzas, épocas de dinero justo, ser padre cerca de los 50 y el intento de volver a ponerme en forma a esta edad.</p>
-      <p>Hay muchos hombres de más de 50 bloqueados, perdidos, sin saber qué camino coger. Yo he estado ahí, y sé lo que cuesta confesarle a alguien lo que de verdad te pasa. Por eso lo primero es escucharte bien, y eso sé hacerlo: soy periodista y he aprendido a preguntar y a escuchar. Después buscamos juntos qué caminos hay. Atajos no, pero caminos sí.</p>
-      <p>Estoy aquí porque sé lo poco que se habla de esto entre hombres, y lo mucho que ayuda encontrar a alguien que no te mira desde arriba.</p>
-      <p><a class="btn" href="#contacto" data-goatcounter-click="quien-escribeme">Escríbeme</a></p>
+      <p>Me llamo Rafael Ahumada García, tengo 56 años y soy periodista. He tenido que reinventarme más de una vez: trabajos precarios, una separación, mudanzas, épocas de dinero justo y ser padre cerca de los 50.</p>
+      <p>Lo primero es escucharte bien, y eso sé hacerlo. Después buscamos juntos qué caminos hay. Atajos no, pero caminos sí.</p>
+      <h3 class="historia">Mi historia</h3>
+      <p>No vengo a dar lecciones: soy uno más. El principio de mi libro se lee gratis.</p>
+      <video class="video-libro" controls playsinline preload="none" poster="libro-poster.jpg" width="720" height="1280" aria-label="Rafael Ahumada presenta su libro"><source src="libro.mp4" type="video/mp4"></video>
+      <p class="centrado"><a class="btn" href="libro.html" data-goatcounter-click="quien-libro">Leer el principio gratis</a></p>
       </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="com-sec" id="comunidad">
-  <div class="wrap">
-    <div class="hero-cols">
-      <figure class="hero-img"><img loading="lazy" src="camino.jpg" alt="Un hombre camina por una carretera vacía; al fondo, un sofá" width="1376" height="768"></figure>
-      <div class="hero-txt">
-        <h2>Aquí hablamos</h2>
-        <p><strong>Un espacio privado para hombres de 50 en adelante. Cuenta lo tuyo, comenta o, si prefieres, solo lee.</strong></p>
-        <p>Pasados los 50, a muchos nos cambia el paisaje: una separación, unos hijos que ya hacen su vida fuera de casa, un trabajo que se acaba o, sin más, los años que van cayendo. Y un día te ves descolocado, sin saber hacia dónde tirar.</p>
-        <p>Este sitio es para charlar con calma de lo que nos está pasando.</p>
-        <h3>Cómo se entra</h3>
-        <p>Pide entrar con tu correo y un apodo. Cuando se apruebe tu solicitud, te llegará un enlace para acceder.</p>
-        <div class="acciones"><a class="btn btn-com" href="comunidad.html" data-goatcounter-click="boton-comunidad">Aquí hablamos</a></div>
       </div>
     </div>
   </div>
 </section>
 
 <section class="dos-sec">
-  <div class="wrap dos">
-    <div>
-      <h2>Qué no vas a encontrar aquí</h2>
-      <ul class="filas">
-          <li>Ni terapia, ni psicología, ni un sustituto del médico.</li>
-          <li>Ni coaching de «tu mejor versión», ni métodos milagro.</li>
-          <li>Un entrenador o un nutricionista con su plan.</li>
-          <li>Un orientador laboral que te traiga trabajo.</li>
-          <li>Una promesa de cambiarte la vida.</li>
-        </ul>
-      <p class="lead" style="margin-top:1.4em">Si lo que te pasa necesita a un profesional, te lo digo claro y te ayudo a llegar al adecuado. Eso no debilita el servicio: es lo que lo hace de fiar.</p>
-    </div>
+  <div class="wrap faq-caja">
     <div id="faq">
       <h2>Preguntas que quizá te hagas</h2>
       <details><summary>¿Esto es terapia?</summary><p>No. No soy psicólogo ni médico y no diagnostico ni trato nada. Si lo que te pasa necesita a un profesional, te lo digo y te ayudo a dar el paso.</p></details>      <details><summary>¿Tienes alguna formación para esto?</summary><p>No soy psicólogo ni coach titulado. Me formé en coaching sistémico, con 70 horas de cursos de Foment del Treball. Lo que de verdad aporto es saber escuchar y haber pasado por lo mismo.</p></details>
@@ -436,30 +428,10 @@ main>section a.btn,main>section button.btn{font-size:17px!important}
 </section>
 
 
-<section class="test-sec" id="test">
-  <div class="wrap">
-    <div class="test-inv"><h2>Averigua cómo eres</h2><p>Responde a 20 frases, unos 3 minutos. Es gratis: ves al momento unas pinceladas de tu perfil y, si quieres, recibes el resultado completo en tu correo. Es orientativo.</p><a class="btn borde" href="cuestionario.html" data-goatcounter-click="boton-test">Hacer el test gratis</a></div>
-  </div>
-</section>
-
-<section class="contacto-sec" id="contacto">
-  <div class="wrap">
-    <h2 class="titulo-contacto">La charla de 15 minutos, así es</h2>
-    <ul class="charla">
-      <li>Hablamos tú y yo por Zoom, 15 minutos como máximo.</li>
-      <li>No se graba, y no tomo notas sin tu permiso por escrito.</li>
-      <li>Te pregunto cómo estás y qué te trae por aquí. Cuentas lo que quieras y, si te apetece, pensamos juntos un primer paso pequeño.</li>
-      <li>No te pregunto por tu historia completa, no diagnostico y no te digo lo que tienes que hacer. No es terapia ni psicología.</li>
-      <li>La cámara es opcional. Puedes hablar solo con voz, o escribirme antes lo que quieras contarme, y cortar cuando quieras.</li>
-    </ul>
-    <p class="charla-pie">Para pedirla, usa el formulario de aquí abajo, escribe a <a href="mailto:hola@reiniciarse50.com" data-correo data-goatcounter-click="boton-escribeme">hola@reiniciarse50.com</a> o ve por Messenger. Te contesto yo mismo, en un máximo de 48 horas hábiles.</p>
-  </div>
-</section>
-
-<section class="contacto-sec form-sec" aria-label="Contáctame">
+<section class="contacto-sec form-sec" id="contacto" aria-label="Contáctame">
   <div class="wrap contacto-form">
     <h2 class="titulo-contacto">Contáctame</h2>
-    <p class="lead" style="text-align:center">¿Me lo cuentas? Escríbeme en dos líneas cómo estás.</p>
+    <p class="lead" style="text-align:center">¿Me lo cuentas? Escríbeme en dos líneas cómo estás. Si quieres la charla de 15 minutos, dilo en el mensaje.</p>
     <form id="f-contacto" class="cform" novalidate>
       <label class="campo" for="c-nombre">Tu nombre <span class="op-txt">(opcional)</span></label>
       <input type="text" id="c-nombre" name="nombre" maxlength="60" autocomplete="given-name">
@@ -504,6 +476,7 @@ document.querySelectorAll("[data-correo]").forEach(a=>{a.textContent=CONFIG.CORR
   function cuenta(n){ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:n,title:n,event:true}); }
   function unaVez(n){ if(!hechos[n]){hechos[n]=1;cuenta(n);} }
   var v=document.querySelector('.video-presentacion video');
+  var vl=document.querySelector('.video-libro'); if(vl) vl.addEventListener('play',function(){unaVez('libro-video');});
   if(v){
     v.addEventListener('play',function(){unaVez('video-inicio');});
     v.addEventListener('ended',function(){unaVez('video-final');});
